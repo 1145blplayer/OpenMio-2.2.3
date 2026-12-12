@@ -8,23 +8,23 @@ import org.spongepowered.asm.mixin.gen.Invoker;
 @Mixin({LivingEntity.class})
 public interface mhJf6ZDyMixin {
    @Accessor("leaningPitch")
-   float mio$getLeaningPitch();
+   default float mio$getLeaningPitch() { return 0.0f;}
 
    @Accessor("glidingTicks")
-   void mio$setGlidingTicks(int var1);
+   default void mio$setGlidingTicks(int var1) {}
 
    @Accessor("leaningPitch")
-   void mio$setLeaningPitch(float var1);
+   default void mio$setLeaningPitch(float var1) {}
 
    @Accessor("lastLeaningPitch")
-   float mio$getLastLeaningPitch();
+   default float mio$getLastLeaningPitch() { return 0.0f;}
 
    @Accessor("lastLeaningPitch")
-   void mio$setLastLeaningPitch(float var1);
+   default void mio$setLastLeaningPitch(float var1) {}
 
    @Accessor("itemUseTimeLeft")
-   void setItemUseTimeLeft(int var1);
+   default void setItemUseTimeLeft(int var1) {}
 
    @Invoker("getHandSwingDuration")
-   int getSwingDuration();
+   default int getSwingDuration() { return 0;}
 }

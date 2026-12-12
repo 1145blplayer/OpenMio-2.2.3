@@ -8,5 +8,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({ClientConnection.class})
 public interface mp0s2UuOMixin {
    @Accessor("channel")
-   Channel getChannel();
+   default Channel getChannel() { return null;}
 }

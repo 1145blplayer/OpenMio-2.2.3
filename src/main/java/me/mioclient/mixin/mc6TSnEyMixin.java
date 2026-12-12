@@ -9,9 +9,9 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 public interface mc6TSnEyMixin {
    @Mutable
    @Accessor("pitch")
-   void mio$setPitch(float var1);
+   default void mio$setPitch(float var1) {}
 
    @Mutable
    @Accessor("yaw")
-   void mio$setYaw(float var1);
+   default void mio$setYaw(float var1) {}
 }

@@ -10,5 +10,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 public interface mnPOv40VMixin {
    @Mutable
    @Accessor("payload")
-   void setCustomPayload(CustomPayload var1);
+   default void setCustomPayload(CustomPayload var1) {}
 }

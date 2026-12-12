@@ -9,8 +9,8 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({WorldRenderer.class})
 public interface MixinFramebuffer {
    @Accessor
-   void setEntityOutlineFramebuffer(Framebuffer var1);
+   default void setEntityOutlineFramebuffer(Framebuffer var1) {}
 
    @Accessor("frustum")
-   Frustum getFrustum();
+   default Frustum getFrustum() { return null;}
 }

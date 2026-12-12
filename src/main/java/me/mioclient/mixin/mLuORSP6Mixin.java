@@ -9,13 +9,13 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 public interface mLuORSP6Mixin {
    @Mutable
    @Accessor("velocityX")
-   void setX(int var1);
+   default void setX(int var1) {}
 
    @Mutable
    @Accessor("velocityY")
-   void setY(int var1);
+   default void setY(int var1) {}
 
    @Mutable
    @Accessor("velocityZ")
-   void setZ(int var1);
+   default void setZ(int var1) {}
 }

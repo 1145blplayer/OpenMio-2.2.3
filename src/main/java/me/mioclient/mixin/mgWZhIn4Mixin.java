@@ -7,5 +7,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({AbstractSoundInstance.class})
 public interface mgWZhIn4Mixin {
    @Accessor("volume")
-   void setVolume(float var1);
+   default void setVolume(float var1) {}
 }

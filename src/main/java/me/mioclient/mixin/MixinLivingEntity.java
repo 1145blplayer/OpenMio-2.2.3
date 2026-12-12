@@ -8,14 +8,14 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({FireworkRocketEntity.class})
 public interface MixinLivingEntity {
    @Accessor("life")
-   void setLife(int var1);
+   default void setLife(int var1) {}
 
    @Accessor("life")
-   int getLife();
+   default int getLife() { return 0;}
 
    @Accessor("lifeTime")
-   int getLifeTime();
+   default int getLifeTime() { return 0;}
 
    @Accessor("shooter")
-   LivingEntity mio$getShooter();
+   default LivingEntity mio$getShooter() { return null;}
 }

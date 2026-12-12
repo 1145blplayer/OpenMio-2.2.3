@@ -9,5 +9,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 public interface mnieyLzeMixin {
    @Mutable
    @Accessor("chatMessage")
-   void setChatMessage(String var1);
+   default void setChatMessage(String var1) {}
 }

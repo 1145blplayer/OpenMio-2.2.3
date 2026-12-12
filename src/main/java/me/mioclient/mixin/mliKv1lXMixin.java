@@ -10,5 +10,5 @@ import me.mioclient.feature.Command;
 public interface mliKv1lXMixin {
    @Mutable
    @Accessor("command")
-   void setCommand(String var1);
+   default void setCommand(String var1) {}
 }

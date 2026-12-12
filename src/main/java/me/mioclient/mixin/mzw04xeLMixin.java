@@ -7,8 +7,8 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({ClientPlayerEntity.class})
 public interface mzw04xeLMixin {
    @Accessor("lastYawClient")
-   float lastYaw();
+   default float lastYaw() { return 0.0f;}
 
    @Accessor("lastOnGround")
-   boolean lastOnGround();
+   default boolean lastOnGround() { return false;}
 }

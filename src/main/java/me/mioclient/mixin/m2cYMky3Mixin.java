@@ -9,29 +9,29 @@ import me.mioclient.module.Position;
 @Mixin({PlayerMoveC2SPacket.class})
 public interface m2cYMky3Mixin {
    @Accessor("changePosition")
-   boolean isChangePosition();
+   default boolean isChangePosition() { return false;}
 
    @Mutable
    @Accessor("onGround")
-   void setOnGround(boolean var1);
+   default void setOnGround(boolean var1) {}
 
    @Mutable
    @Accessor("yaw")
-   void setYaw(float var1);
+   default void setYaw(float var1) {}
 
    @Mutable
    @Accessor("pitch")
-   void setPitch(float var1);
+   default void setPitch(float var1) {}
 
    @Mutable
    @Accessor("x")
-   void setX(double var1);
+   default void setX(double var1) {}
 
    @Mutable
    @Accessor("y")
-   void setY(double var1);
+   default void setY(double var1) {}
 
    @Mutable
    @Accessor("z")
-   void setZ(double var1);
+   default void setZ(double var1) {}
 }

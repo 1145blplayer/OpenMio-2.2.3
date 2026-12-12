@@ -10,5 +10,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 public interface DuckVec3d {
    @Accessor("position")
    @Mutable
-   void mio$setPos(Vec3d var1);
+   default void mio$setPos(Vec3d var1) {}
 }

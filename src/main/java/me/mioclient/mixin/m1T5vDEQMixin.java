@@ -8,5 +8,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({OutlineVertexConsumerProvider.class})
 public interface m1T5vDEQMixin {
    @Accessor("plainDrawer")
-   Immediate getParent();
+   default Immediate getParent() { return null;}
 }

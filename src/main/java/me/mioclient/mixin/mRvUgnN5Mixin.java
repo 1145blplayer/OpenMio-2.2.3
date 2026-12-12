@@ -8,5 +8,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({PostEffectProcessor.class})
 public interface mRvUgnN5Mixin {
    @Accessor
-   List getPasses();
+   default List getPasses() { return null;}
 }

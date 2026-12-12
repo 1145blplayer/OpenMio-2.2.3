@@ -7,11 +7,11 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({SuggestionWindow.class})
 public interface maEFkM2cMixin {
    @Accessor("completed")
-   boolean isCompleted();
+   default boolean isCompleted() { return false;}
 
    @Accessor("typedText")
-   String getTypedText();
+   default String getTypedText() { return null;}
 
    @Accessor("selection")
-   int getSelection();
+   default int getSelection() { return 0;}
 }

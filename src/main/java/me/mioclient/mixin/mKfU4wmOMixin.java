@@ -9,13 +9,13 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 public interface mKfU4wmOMixin {
    @Mutable
    @Accessor("x")
-   void setX(double var1);
+   default void setX(double var1) {}
 
    @Mutable
    @Accessor("y")
-   void setY(double var1);
+   default void setY(double var1) {}
 
    @Mutable
    @Accessor("z")
-   void setZ(double var1);
+   default void setZ(double var1) {}
 }

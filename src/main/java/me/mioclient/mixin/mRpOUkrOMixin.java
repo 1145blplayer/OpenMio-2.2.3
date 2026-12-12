@@ -8,5 +8,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({MerchantScreenHandler.class})
 public interface mRpOUkrOMixin {
    @Accessor("merchant")
-   Merchant mio$getMerchant();
+   default Merchant mio$getMerchant() { return null;}
 }

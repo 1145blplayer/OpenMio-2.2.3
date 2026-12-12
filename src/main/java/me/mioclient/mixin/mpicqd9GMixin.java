@@ -7,5 +7,5 @@ import org.spongepowered.asm.mixin.gen.Invoker;
 @Mixin({ClientPlayerInteractionManager.class})
 public interface mpicqd9GMixin {
    @Invoker("syncSelectedSlot")
-   void sync();
+   default void sync() {}
 }

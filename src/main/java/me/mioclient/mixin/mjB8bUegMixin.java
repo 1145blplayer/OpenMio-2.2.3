@@ -9,25 +9,25 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 public interface mjB8bUegMixin {
    @Mutable
    @Accessor("end")
-   void mio$setEnd(float var1);
+   default void mio$setEnd(float var1) {}
 
    @Mutable
    @Accessor("red")
-   void mio$setRed(float var1);
+   default void mio$setRed(float var1) {}
 
    @Mutable
    @Accessor("green")
-   void mio$setGreen(float var1);
+   default void mio$setGreen(float var1) {}
 
    @Mutable
    @Accessor("blue")
-   void mio$setBlue(float var1);
+   default void mio$setBlue(float var1) {}
 
    @Mutable
    @Accessor("start")
-   void mio$setStart(float var1);
+   default void mio$setStart(float var1) {}
 
    @Mutable
    @Accessor("alpha")
-   void mio$setAlpha(float var1);
+   default void mio$setAlpha(float var1) {}
 }

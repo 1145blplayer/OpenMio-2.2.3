@@ -9,5 +9,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 public interface mDf9Mg3BMixin {
    @Mutable
    @Accessor("username")
-   void setUsername(String var1);
+   default void setUsername(String var1) {}
 }

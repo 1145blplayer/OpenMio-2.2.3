@@ -9,9 +9,9 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 public interface mRGyqAdpMixin {
    @Mutable
    @Accessor("time")
-   void setTime(long var1);
+   default void setTime(long var1) {}
 
    @Mutable
    @Accessor("timeOfDay")
-   void setTimeOfDay(long var1);
+   default void setTimeOfDay(long var1) {}
 }

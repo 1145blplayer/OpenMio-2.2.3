@@ -10,11 +10,11 @@ import org.spongepowered.asm.mixin.gen.Invoker;
 @Mixin({Screen.class})
 public interface m08cuMjQMixin {
    @Invoker("addDrawableChild")
-   Element addDrawableChildHook(Element var1);
+   default Element addDrawableChildHook(Element var1) { return null;}
 
    @Accessor
-   void setDrawables(List var1);
+   default void setDrawables(List var1) {}
 
    @Accessor
-   List getDrawables();
+   default List getDrawables() { return null;}
 }

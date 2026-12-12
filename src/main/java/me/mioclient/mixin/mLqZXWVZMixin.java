@@ -8,8 +8,8 @@ import org.spongepowered.asm.mixin.gen.Invoker;
 @Mixin({MerchantScreen.class})
 public interface mLqZXWVZMixin {
    @Accessor("selectedIndex")
-   void mio$setSelected(int var1);
+   default void mio$setSelected(int var1) {}
 
    @Invoker("syncRecipeIndex")
-   void mio$syncRecipe();
+   default void mio$syncRecipe() {}
 }
