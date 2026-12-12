@@ -8,5 +8,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({ClientWorld.class})
 public interface mg9iom1aMixin {
    @Accessor("pendingUpdateManager")
-   default PendingUpdateManager getPendingUpdateManager() { return null;}
+   PendingUpdateManager getPendingUpdateManager();
 }

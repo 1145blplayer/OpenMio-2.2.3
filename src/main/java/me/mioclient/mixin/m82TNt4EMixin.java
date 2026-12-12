@@ -8,10 +8,10 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({NativeImage.class})
 public interface m82TNt4EMixin {
    @Accessor("sizeBytes")
-   default long mio$getSize() { return 0L;}
+   long mio$getSize();
 
    @Accessor("pointer")
-   default long mio$getPointer() { return 0L;}
+   long mio$getPointer();
 
    @Accessor("MEMORY_POOL")
    static MemoryPool mio$getPool() {

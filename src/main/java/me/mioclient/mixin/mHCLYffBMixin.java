@@ -11,5 +11,5 @@ import org.spongepowered.asm.mixin.gen.Invoker;
 @Mixin({DrawContext.class})
 public interface mHCLYffBMixin {
    @Invoker("drawTooltip")
-   default void drawTooltipsHook(TextRenderer var1, List var2, int var3, int var4, TooltipPositioner var5, Identifier var6) {}
+   void drawTooltipsHook(TextRenderer var1, List var2, int var3, int var4, TooltipPositioner var5, Identifier var6);
 }

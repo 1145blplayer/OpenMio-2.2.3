@@ -7,5 +7,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({PlayerInteractEntityC2SPacket.class})
 public interface mib2tfkMMixin {
    @Accessor("entityId")
-   default int getEntityId() { return 0;}
+   int getEntityId();
 }

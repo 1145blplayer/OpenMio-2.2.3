@@ -10,24 +10,24 @@ import org.spongepowered.asm.mixin.gen.Invoker;
 @Mixin({MinecraftClient.class})
 public interface mlUTO7T7Mixin {
    @Accessor("itemUseCooldown")
-   default void setItemUseCooldown(int var1) {}
+   void setItemUseCooldown(int var1);
 
    @Accessor("itemUseCooldown")
-   default int getItemUseCooldown() { return 0;}
+   int getItemUseCooldown();
 
    @Accessor("disconnecting")
-   default boolean mio$isDisconnecting() { return false;}
+   boolean mio$isDisconnecting();
 
    @Invoker("doItemUse")
-   default void interact() {}
+   void interact();
 
    @Invoker("doAttack")
-   default boolean attack() { return false;}
+   boolean attack();
 
    @Mutable
    @Accessor("framebuffer")
-   default void mio$setFramebuffer(Framebuffer var1) {}
+   void mio$setFramebuffer(Framebuffer var1);
 
    @Accessor("framebuffer")
-   default Framebuffer mio$getFrambuffer() { return null;}
+   Framebuffer mio$getFrambuffer();
 }

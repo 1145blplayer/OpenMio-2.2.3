@@ -10,29 +10,29 @@ import me.mioclient.module.movement.Sprint;
 public interface mjKE8rPfMixin {
    @Mutable
    @Accessor("right")
-   default void mio$setRight(boolean var1) {}
+   void mio$setRight(boolean var1);
 
    @Mutable
    @Accessor("jump")
-   default void mio$setJump(boolean var1) {}
+   void mio$setJump(boolean var1);
 
    @Mutable
    @Accessor("forward")
-   default void mio$setForward(boolean var1) {}
+   void mio$setForward(boolean var1);
 
    @Mutable
    @Accessor("backward")
-   default void mio$setBack(boolean var1) {}
+   void mio$setBack(boolean var1);
 
    @Mutable
    @Accessor("left")
-   default void mio$setLeft(boolean var1) {}
+   void mio$setLeft(boolean var1);
 
    @Mutable
    @Accessor("sneak")
-   default void mio$setSneak(boolean var1) {}
+   void mio$setSneak(boolean var1);
 
    @Mutable
    @Accessor("sprint")
-   default void mio$setSprint(boolean var1) {}
+   void mio$setSprint(boolean var1);
 }

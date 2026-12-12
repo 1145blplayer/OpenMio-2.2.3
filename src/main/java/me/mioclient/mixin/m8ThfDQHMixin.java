@@ -7,5 +7,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({AbstractBlock.class})
 public interface m8ThfDQHMixin {
    @Accessor("collidable")
-   default boolean isCollidable() { return false;}
+   boolean isCollidable();
 }

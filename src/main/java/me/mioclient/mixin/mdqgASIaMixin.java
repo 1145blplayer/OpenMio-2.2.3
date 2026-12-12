@@ -11,5 +11,5 @@ import me.mioclient.module.movement.Velocity;
 public interface mdqgASIaMixin {
    @Mutable
    @Accessor("playerKnockback")
-   default void setVelocity(Optional var1) {}
+   void setVelocity(Optional var1);
 }

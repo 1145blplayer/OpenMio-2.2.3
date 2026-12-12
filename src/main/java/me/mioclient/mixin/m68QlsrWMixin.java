@@ -8,5 +8,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({MultiPhaseParameters.class})
 public interface m68QlsrWMixin {
    @Accessor("target")
-   default Target mio$getTarget() { return null;}
+   Target mio$getTarget();
 }
