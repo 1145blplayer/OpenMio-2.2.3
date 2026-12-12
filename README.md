@@ -1,5 +1,7 @@
 # OpenMio 2.2.3
 
+<img width="1920" height="1080" alt="mio" src="https://github.com/user-attachments/assets/0a2d7ea2-036e-4d37-91b7-7fe19029d12c" />
+
 Open-source reconstruction of the Mio Client 2.2.3 (Minecraft 1.21.5 Fabric utility mod) from its obfuscated jar — deobfuscated at bytecode level, decompiled, remapped to Yarn, and patched into a buildable Fabric Loom project.
 
 ## Build
