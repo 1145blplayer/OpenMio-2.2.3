@@ -1,0 +1,21 @@
+
+> Configure project :
+Fabric Loom: 1.10.1
+
+> Task :compileJava UP-TO-DATE
+> Task :processResources
+> Task :classes
+> Task :compileTestJava NO-SOURCE
+> Task :jar
+> Task :processIncludeJars
+> Task :sourcesJar
+> Task :validateAccessWidener
+> Task :check
+> Task :remapJar
+> Task :remapSourcesJar
+> Task :assemble
+> Task :build
+
+BUILD SUCCESSFUL in 20s
+8 actionable tasks: 7 executed, 1 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.2.0/userguide/configuration_cache_enabling.html
