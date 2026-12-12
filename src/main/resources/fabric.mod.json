@@ -1,0 +1,8 @@
+{
+	"schemaVersion": 1,
+	"id": "mioclient",
+	"version": "1.0",
+	"name": "Mio Client",
+	"authors": ["me"],
+	"mixins": ["mio.mixins.json"]
+}

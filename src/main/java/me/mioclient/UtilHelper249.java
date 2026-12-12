@@ -1,0 +1,34 @@
+package me.mioclient;
+
+public class UtilHelper249 extends me.mioclient.UtilHelper44 {
+    // [src-fix] signature stub regenerated from class file (decompile unavailable)
+    public boolean m$$xdE1pKMnQaHoNjGuzs4v9bEcLGpNiQWSPXDJKKKJTWVf7qBaWPIK5TjpSIuGnLYx7OPE41UFzdyDkM4n9HURwgcsJ6zAalSB8;
+    public boolean m$$LH7WAZYPPDVnndCHX9M2ksD6cuL7yeUKtHcRV9oKqCEUwIup7c9PW9jiAXxeaDDfjZNgV3JyySUw0lRUQ1cqpdVovhppgB72l;
+    public boolean m$$3mmkFv8Q2MmAF0R5spAnwhiC7z4wtOoUIGvep8NdNirA7zHEBwfGIhdh7h78IJTXF8mcK5HEnBQ8ILMBmr1GiuQPHQgM01B0I;
+    public int m$$ucf2iorvcvpz4hlPtXzIYmyRiRuvBf88iZIAUCk2tf5D0VeclAIg2rEdvg6x4OoQxCRlwdI8MscVFLjj5je7tFfKwA0BC763i;
+    public int m$$apahUYszInJhzOnSVn6L8EFedIa1F4KeAxCdVwtkNHUSqVXE29ISJCe0rmorfiI9zx0XdyCH8xXWEoDJHrqjoKWIrTPCWqCKv;
+    public int m$$w3l0NBvkrhRf5KCAkWWSG8tKMoNxOd8HAaAGexXhfFqeXQAxjOXtHorBKdTwRkcZIY04kE6QEsJTVKxSzJecSmsAcUAgPQmBi;
+    public me.mioclient.UtilHelper73 m$$eOO3Uwo0Rj1Bpew2SR8q8NI905v14HzN7jkWwmBtOue3L4BjMbPTTGB28hBCgkscnm1rDV5gk2ZbIafDt9wXLJLlAQqX9nvWD;
+    public me.mioclient.Enum_mbs4qk[] m$$IFOEWH8qOMEFF3gG1wbnHyB7f340BzxPyFQIudR8WsHAW9jaYVb8mRVbKtCN41LkJThIkrtu2zxng9oADRmtr17HqYzRD5l9q;
+    public static int _u0101__u0201__u0301__u0401__u0601__u0701__u0801__u0901__u0A01__u0B01__u0E01__u0F01__u1001__u1101__u1201__u1301__u1401__u1501__u1601__u1701__u1801__u1901__u1A01__u1B01__u1C01__u1D01__u1E01__u1F01__u2101__u2201__u2301__u2401__u2501__u2701__u2801__u2901__u2A01__u2B01__u2C01__u2D01__u2E01__u2F01__u3001__u3101__u3201__u3301__u3401__u3501__u3601__u3701__u3801__u3901__u3A01__u3B01__u3C01__u3D01__u3E01__u3F01__u4001__u4101__u4201__u4301__u4401__u4501__u4601__u4701__u4801__u4901__u4A01__u4B01__u4C01__u4D01__u4E01__u4F01__u5001__u5101__u5201__u5301__u5401__u5501__u5601__u5701__u5801__u5901__u5A01__u5B01__u5C01__u5D01__u5E01__u5F01__u6001__u6101__u6201__u6301__u6401__u6501__u6601__u6701__u6801__u6901__u6A01__u6B01__u6C01__u6D01__u6E01__u6F01__u7001__u7101__u7201__u7301__u7401__u7501__u7601__u7701__u7801__u7901__u7A01__u7B01__u7C01__u7D01__u7E01__u7F01__u8001__u8101__u8201__u8301__u8401__u8501__u8601__u8701__u8801__u8901__u8A01__u8B01__u8C01__u8D01__u8E01__u8F01__u9001__u9101__u9201__u9301__u9401__u9501__u9601__u9701__u9801__u9901__u9A01__u9B01__u9C01__u9D01__u9E01__u9F01__uA001__uA101__uA201__uA301__uA401__uA501__uA601__uA701__uA801__uA901__uAA01__uAB01__uAC01__uAD01__uAE01__uAF01__uB001__uB101__uB201__uB301__uB401__uB501__uB601__uB701__uB801__uB901__uBA01__uBB01__uBC01__uBD01_;
+    public UtilHelper249(me.mioclient.NotificationsHelper3 var0, int var1) { }
+    public void m$$vLtW9dULlDhQqe3r8LmacfOzkh7gauDrEsRrv0jz0NO6jjztnZM8JbVKTC2kUzVWbdBB10vpxPLIeejD2hTZmu3HInhI7sLMd() {}
+    public int m$$MmMjFgbS24f1snEIEkO47Tv8Z5pN2PT5CB3LgYHd9cXVxvdsMwwGOxp2HC1VtSIZuQX99iLhjF17UpC6cQJ5zTS1K9o4ZTbGX() { return 0;}
+    public void m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(net.minecraft.client.gui.DrawContext var0, net.minecraft.client.util.math.MatrixStack var1, double var2, double var3) {}
+    public void m$$VQeBiYQFF92st4KpYnl7JJZWvgzGjBP4Dd9SFTh4QWYtzxAIcX5Qp3MUZowrwkKm0ljNF9ZAlkex9P3KyEVeoeW2idm8qJEa8(int var0) {}
+    public void m$$3JcajtbThPHohIomLk13yVXfISXGkrqyZ6Rmpcw9IBJvovUjk6OLE2iLQfWqX8RCFxD8jirmqckSWViBbwgcgRTCCuuYYzaHg(int var0) {}
+    public me.mioclient.Enum_mbs4qk m$$VBwkgcl0rGho4ES7mWprsV2OzLphg9yLQNRYmPzcShJubmrcnxC6FlBD3OHXQSj46PZsrAly6NUrLD5MSMQardKMRD4yJDNDz(int var0, int var1, int var2) { return null;}
+    public void m$$9QDdnsyEflGDEsgxkyYQVbrKrpcf4HqZY1z3FvtArZBiJcPpQZmqP2eCo87fQFURTuvjSX7WOmbsbkmRiXfjT8jJk3VhfRCGs(int var0) {}
+    public void m$$9T5ZvhWpxUkkLKghKGDVKVAnODSkxbggr1q5hiy8nqMEZMwXQV51LiFMaEjJyybmLRffPRwuqox0jdPgdd1HSVmsYcNtWJKZi(int var0) {}
+    public void m$$wvW50quzgfNb14tdADN9qvI2jKMu81VDEOANdQThtoowiT1lO6v5VgD2f2rR0L0iGmorXVEMfhnssUHAWRsWg9s6NCh3M3lYN(int var0) {}
+    public void m$$oOr2CyT7w0VNicVMPXlGMfr1boTam19Fd3bZupoiTq1fHYuBAu5AjQVrnObGK1JwJOMrimU60XOON0Yw91E4qJgjsjdStOpRi(int var0) {}
+    public void m$$YrpJ6869U2rSKShK6qVYC7l8N6p5RKQppqyNdpa8AmP9rqbvrOzgAbRACWncUQoWyeUpKiNfg5deogpEAwtx0AgcycAxEYycB(int var0) {}
+    public boolean m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(me.mioclient.UtilHelper73 var0, int var1, int var2) { return false;}
+    public boolean m$$U07Rr2ofjRcmUA6QhPzXslXNOFufwtMiGJG8TZchIFZaWxl3hMhO2YZrsAsNAVIaRCanwYWuiNYgWd6uEu76NduHoJDwCl2Hk(me.mioclient.UtilHelper73 var0, int var1, int var2, int var3) { return false;}
+    public void m$$VPICUyx7NkKiYyY3FMuS62soolvfozrrikGsKJLoBf9p7agerpjiLO6Yyyt9pEHUnkhDpLOxMBp58KkDKma3PN1TEXbeckPBU(int var0) {}
+    public int m$$hXF9Wica9zBZra21yH7jvRILZV3NL1s1tn9k83EJ1cXMIssxQ12KyDEFnOA2kEduqS1D7d6n67KLulHSKFZhhzV5bniUilG1G() { return 0;}
+    public static java.lang.String m$$TqMMMN52XFVgpJQPcTWGwCz5FK8ZXdtLg6SHN7an8YTGVe2BNtuMASMZSEEkqJ9yVfifeX1I1agmMT44eCQ3P8MKnUeGfDJAg(java.lang.invoke.MethodHandles.Lookup var0, java.lang.String var1, java.lang.Class var2, int var3) { return null;}
+   public boolean m$$boSDDsnld9fpfI2CRgKHgbDs8IDUChFQx4u41dIxUQqbHFB7q7U49ZQqHgtfyR92qixZIWZtzmz4QKTOg7Px7NCDSmsciXVvN() { return false;}
+   public me.mioclient.module.client.UI m$$zyn0gEkcOBRytAdhOEKcYEgNrwz2Uc6QUiNhvpof22fcwncOXpGTl0m4VtJOdWhaV6TRPcwEqSytyMFvYSEz4iDye93ELux2K() { return null;}
+   public float m$$bFXhnBGulPOZfyyxp5xp19zQPow69HB3Wtuv8hNzeRbyReu5B6zXVDaRqTFXJWQTQ3PV1VJL5Azw5V4b0LSl0mfJmBxKf9d7d() { return 0.0f;}
+}

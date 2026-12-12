@@ -1,0 +1,28 @@
+package me.mioclient;
+
+public class IllegalDisconnectHelper extends me.mioclient.UtilHelper210 {
+    // [src-fix] signature stub regenerated from class file (decompile unavailable)
+    public me.mioclient.NotificationsHelper2 m$$6C2utBdKijoHbul2s8HoHPBh8vWuxSNNsSVhp2WbqzeVlJ9PR5L7iPWJxXhkCPq6sKSsFWnCYWTrzVLxg0uLvPABphlCByWGG;
+    public me.mioclient.NotificationsHelper2 m$$bz5qN5XBDShZ7uNjUWDrrvy4sxYrDXxAxA5EQjow78uwg6nVkaNgG4nhMRCvXdyNhCByEVHzUIPhpx5SjjksPi31vqxqZX6VF;
+    public me.mioclient.AmbienceHelper5 m$$127sU6pg4gZfZB326fDBk55YQ5ZWrwCWB8PoDAg19Me5Pnwms7BvtX8YsFM2HN8p00n6uXKqhFqdTo39zhSOvxWjR5GdR5xok;
+    public boolean m$$kpERieVt0s0wTRQ2FsLy15XVEKBE3XYcRVJvSmtr2JNMtZsNIOEG85SvTWSZDmLdQ1FH1riicBNVEifhMHYYXoxdJShs1sGHO;
+    public net.minecraft.item.ItemStack m$$OgOHWmVixQRlmsnaO8JGsM6O9t4AtzsjRUPWfP0T8FV0G3Qu3flFkNL93X6AvaBtopRmtp4L9TlxgDmw8mBBT86BYeoM8YzaL;
+    public net.minecraft.item.ItemStack m$$cY0JZMSlUHWI47YdZ5BULY8zi1P8wLqeDH2fMjQyRJ2kVahxsPrGgXLfFa4nFTQFBUJzrh2tYgdI7e4YYHIxUcL4aQC8SrwFf;
+    public static int _u0101__u0201__u0301__u0401__u0601__u0701__u0801__u0901__u0A01__u0B01__u0E01__u0F01__u1001__u1101__u1201__u1301__u1401__u1501__u1601__u1701__u1801__u1901__u1A01__u1B01__u1C01__u1D01__u1E01__u1F01__u2101__u2201__u2301__u2401__u2501__u2701__u2801__u2901__u2A01__u2B01__u2C01__u2D01__u2E01__u2F01__u3001__u3101__u3201__u3301__u3401__u3501__u3601__u3701__u3801__u3901__u3A01__u3B01__u3C01__u3D01__u3E01__u3F01__u4001__u4101__u4201__u4301__u4401__u4501__u4601__u4701__u4801__u4901__u4A01__u4B01__u4C01__u4D01__u4E01__u4F01__u5001__u5101__u5201__u5301__u5401__u5501__u5601__u5701__u5801__u5901__u5A01__u5B01__u5C01__u5D01__u5E01__u5F01__u6001__u6101__u6201__u6301__u6401__u6501__u6601__u6701__u6801__u6901__u6A01__u6B01__u6C01__u6D01__u6E01__u6F01__u7001__u7101__u7201__u7301__u7401__u7501__u7601__u7701__u7801__u7901__u7A01__u7B01__u7C01__u7D01__u7E01__u7F01__u8001__u8101__u8201__u8301__u8401__u8501__u8601__u8701__u8801__u8901__u8A01__u8B01__u8C01__u8D01__u8E01__u8F01__u9001__u9101__u9201__u9301__u9401__u9501__u9601__u9701__u9801__u9901__u9A01__u9B01__u9C01__u9D01__u9E01__u9F01__uA001__uA101__uA201__uA301__uA401__uA501__uA601__uA701__uA801__uA901__uAA01__uAB01__uAC01__uAD01__uAE01__uAF01__uB001__uB101__uB201__uB301__uB401__uB501__uB601__uB701__uB801__uB901__uBA01__uBB01__uBC01__uBD01_;
+    public IllegalDisconnectHelper(me.mioclient.AmbienceHelper3 var0, me.mioclient.FastLatencyHelper4 var1) { }
+    public void m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(net.minecraft.client.gui.DrawContext var0, net.minecraft.client.util.math.MatrixStack var1, double var2, double var3) {}
+    public void m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(double var0, double var1, int var2) {}
+    public void m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(net.minecraft.client.util.math.MatrixStack var0, float var1, float var2, float var3, float var4, boolean var5) {}
+    public me.mioclient.FastFallHelper m$$3p7t07HFfQhhPeIzo51Vrab0JGrwd73SFr7EoQwxr1Mfye8wukWbKzL1WDMjaVxhZRFes7nnqRkUFwpugSRswrnx4a7uuTY3T(int var0, boolean var1, int var2) { return null;}
+    public void m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(net.minecraft.item.ItemStack var0, me.mioclient.FastLatencyHelper4 var1) {}
+    public int m$$0vzO9Gyjq6idWaQ9ABS97SCS0Nukwg1q71gkVk7rnWeZ2hUf0pBxgvrkIdBTyXfcm76gBakkGdx6icLILbzJJEiqUC8CWQcmX() { return 0;}
+    public net.minecraft.item.ItemStack m$$DGJ4u2DhZGk0yATNm7joz84pQMBsxvdsyJA1IDFSVsfvzFSWHM5SIM6OZF5P9MbVAqvkU8ApREIRaBmH4AqAkXI4YKO0g4qcE(int var0) { return null;}
+    public net.minecraft.item.ItemStack m$$sooW9Ac7cAX9LQWpyK7vrgUIUyzZMZlg1AxXnrlvlAV7HX7nRu5cuVnWFiBKMG4HInJwMFCou3f81RIOAvnQIm2bb8xQ2Zl2F(int var0) { return null;}
+    public void m$$1sOCcTvY9bKrHtctf4tJkRGMFNquAfFAGMwqcAIFd0rpqtzV2pTSoNAG8QQF3hbdZVOdsdVRRWcdbmlDGQ7YwLk1nxG3yGtjh(net.minecraft.item.ItemStack var0, int var1) {}
+    public void m$$ngwg8fTtoOoDXHuvM7rQ6l7gngZbp1iZUdtAfFU14IzEqfuGgJFAdZPT3KarwIDr7AGhdLNcCUrLz0FBv5C6tAEQ7NAYSEl2T(net.minecraft.item.ItemStack var0, int var1) {}
+    public void m$$Pf7bG2bCZB8rltYxVwN3igcNio67b5aH43GjjoejGSzSYVDan7f7yyihiOE3FMdm2nFsNvE7cPYJMTb8mQJEhQ1shd6wYccAY(int var0) {}
+    public boolean m$$licjiEOOlD0vjheSeO8kv6b4V6EDO8RF95uS9bvP985kq4Eu0qxcCGhj7wNuBe09Yq4iEaMSSchvfeDP2rYa9oFzMooZeLQkQ(int var0) { return false;}
+   public boolean m$$boSDDsnld9fpfI2CRgKHgbDs8IDUChFQx4u41dIxUQqbHFB7q7U49ZQqHgtfyR92qixZIWZtzmz4QKTOg7Px7NCDSmsciXVvN() { return false;}
+   public int m$$hXF9Wica9zBZra21yH7jvRILZV3NL1s1tn9k83EJ1cXMIssxQ12KyDEFnOA2kEduqS1D7d6n67KLulHSKFZhhzV5bniUilG1G() { return 0;}
+   public me.mioclient.module.client.UI m$$zyn0gEkcOBRytAdhOEKcYEgNrwz2Uc6QUiNhvpof22fcwncOXpGTl0m4VtJOdWhaV6TRPcwEqSytyMFvYSEz4iDye93ELux2K() { return null;}
+}

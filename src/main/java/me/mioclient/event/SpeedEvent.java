@@ -1,0 +1,23 @@
+package me.mioclient.event;
+
+public class SpeedEvent extends me.mioclient.event.Event {
+    // [src-fix] signature stub regenerated from class file (decompile unavailable)
+    public me.mioclient.AutoToolMode m$$Sn4Ga5XACNw5VzL1e4JWIy9MxyFMOEBK99caJvh1Ec5EviWHSsNypcVGpTCxkGpKECwS2S031FViU5FlRlQN2tNZ2pLxo0FiK;
+    public net.minecraft.client.gui.hud.MessageIndicator m$$3TlkhxhPzINAVabVw4OBq4OKdeIkibYfHPy5Yi6Uv7bTOMeKPeJhX593McHzZYXHNbYu1n9jtaRRbhjEdTaLzJ6Vp0b8h4Mpa;
+    public net.minecraft.network.message.MessageSignatureData signature;
+    public net.minecraft.text.Text m$$oSy7IL3FgiP02cFN7EtmGL2m0y6d4mvguawW2PkPAbHUkvCh2IMunNaNbUnVCY3kGLcJ6HPT7C3DJL3tc9Kmz7uqo0qRlSVTU;
+    public net.minecraft.client.gui.hud.ChatHudLine.Visible m$$3iC5YdLUPCCT5CV7jB9S5ECHo8Usi2nR2PAArfGxVNcB6bbJ7aumxgnUF6xr2mlbvSFcqAcIJRP4xRONv3dZUTFOSBw5702bh;
+    public java.lang.String m$$TrhTqaPkD8KYE4Oihff5Fgnc7bnz6FE4Zg5sHy40Cs0muYwRp5Hwnyl4vVrZ8CFOgc6QatkqXzFi6efiZNsGWCHOmnJgDJCzM;
+    public static int _u0101__u0201__u0301__u0401__u0601__u0701__u0801__u0901__u0A01__u0B01__u0E01__u0F01__u1001__u1101__u1201__u1301__u1401__u1501__u1601__u1701__u1801__u1901__u1A01__u1B01__u1C01__u1D01__u1E01__u1F01__u2101__u2201__u2301__u2401__u2501__u2701__u2801__u2901__u2A01__u2B01__u2C01__u2D01__u2E01__u2F01__u3001__u3101__u3201__u3301__u3401__u3501__u3601__u3701__u3801__u3901__u3A01__u3B01__u3C01__u3D01__u3E01__u3F01__u4001__u4101__u4201__u4301__u4401__u4501__u4601__u4701__u4801__u4901__u4A01__u4B01__u4C01__u4D01__u4E01__u4F01__u5001__u5101__u5201__u5301__u5401__u5501__u5601__u5701__u5801__u5901__u5A01__u5B01__u5C01__u5D01__u5E01__u5F01__u6001__u6101__u6201__u6301__u6401__u6501__u6601__u6701__u6801__u6901__u6A01__u6B01__u6C01__u6D01__u6E01__u6F01__u7001__u7101__u7201__u7301__u7401__u7501__u7601__u7701__u7801__u7901__u7A01__u7B01__u7C01__u7D01__u7E01__u7F01__u8001__u8101__u8201__u8301__u8401__u8501__u8601__u8701__u8801__u8901__u8A01__u8B01__u8C01__u8D01__u8E01__u8F01__u9001__u9101__u9201__u9301__u9401__u9501__u9601__u9701__u9801__u9901__u9A01__u9B01__u9C01__u9D01__u9E01__u9F01__uA001__uA101__uA201__uA301__uA401__uA501__uA601__uA701__uA801__uA901__uAA01__uAB01__uAC01__uAD01__uAE01__uAF01__uB001__uB101__uB201__uB301__uB401__uB501__uB601__uB701__uB801__uB901__uBA01__uBB01__uBC01__uBD01_;
+    public net.minecraft.network.message.MessageSignatureData getSignature() { return null;}
+    public SpeedEvent(net.minecraft.client.gui.hud.MessageIndicator var0, net.minecraft.network.message.MessageSignatureData var1, net.minecraft.text.Text var2) { }
+    public SpeedEvent(net.minecraft.client.gui.hud.ChatHudLine.Visible var0) { }
+    public void m$$VNUxFdmTkySgC55SUm8AuE43GkoYdtoEdVCYZ8rZWUZMa5Mi3mcSOtw0aV4xhExsIlyZfemYIoxfdc4tghJwIOe7MEV6NfTGW(net.minecraft.text.Text var0) {}
+    public void m$$U07Rr2ofjRcmUA6QhPzXslXNOFufwtMiGJG8TZchIFZaWxl3hMhO2YZrsAsNAVIaRCanwYWuiNYgWd6uEu76NduHoJDwCl2Hk(net.minecraft.client.gui.hud.ChatHudLine.Visible var0) {}
+    public java.lang.String m$$F334HMgZjQ75NzbL9Q4ntZlc896c0OGI4KWFL11em4FkR6es2oexG7mLFFb5Vojm8KhUbbWiKw1apvQjSCJYKFYhPUkLXb69z() { return null;}
+    public net.minecraft.client.gui.hud.ChatHudLine.Visible m$$yxWAYHaWAUeFYC9sPtwC4IFE7ouyjbk0jbM2CamuRjSorGdqlDCEDd1ORKfL8lBgugBLdu4aczxDW71V2xovBZOq8OTJweOGB() { return null;}
+    public net.minecraft.text.Text m$$wTto4V8J3MvFrGV8vQpdCA8fakkqiC9SKBFkVxdbEVyMWacyrCZbZ3idim5BonNxGRek9CJeWZQ3mLVaVgIKQbQ22E2wvIuyf() { return null;}
+    public net.minecraft.client.gui.hud.MessageIndicator m$$WAXM39U0rWo2IkPSiWglt9ZhUVs7a1uQ4EJVQ5LOGMa6awAZwudusiKMYKx230zT3BG6TMXI60QmrYpLlL5fpGKkuaSOalCKm() { return null;}
+    public void setSignature(net.minecraft.network.message.MessageSignatureData var0) {}
+    public me.mioclient.AutoToolMode m$$VQQSW9GbXlljQWBOHxDEKQlr52IbhtvvJ7by44tphw0XqecLDFQ0OIHJupuubwT52Vv5FNxkJpdf322ud01iuJLeX88yX3FOx() { return null;}
+}
