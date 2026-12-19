@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class FastLatencyHelper3 extends me.mioclient.UIHelper6 implements me.mioclient.mixin.DuckBorders {
+public class FastLatencyHelper3 extends me.mioclient.UIHelper6 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final java.util.List m$$vNvWNIlQdqA1X9pqmmWN3mh4yb0zV0Mp4xbpRV9ebQqJa9wwq5qPklHz77bmbRMirzoMOsnBRPcsqpWlTtnhkrWzaJmuJoyRb = null;
     public static final me.mioclient.UtilHelper109 m$$UkMLIDrjOC6Jdi7CSfCQemA3p6Pz2hAbzS6CEsMmqTgHagPJqbszjfrmXfXPXCYJZHUpj5CqUIgz766xDY0O8XAZ8Fsd4R7JC = null;

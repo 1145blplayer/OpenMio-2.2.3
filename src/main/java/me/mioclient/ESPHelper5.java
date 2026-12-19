@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class ESPHelper5 implements me.mioclient.mixin.DuckBorders {
+public class ESPHelper5 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final java.awt.Color m$$84oqzDelOYDz3w4as0T4aJN76DMwsZtbwfaXTHHjqlcpFILbrJbW7WwIz4ihW5PH8nCwquLGpo0XD4xEZKXVdilgKwbXqmmNI = null;
     public java.util.Set m$$6tLNvh7TTgd8Fpfuurpn5aTqDe92V0paPTBkuiWhDh4LmdrLUjKo3DpKAEHskrJGBJtoY2R4ajXgGFH3embpcNReE8KOKEWAi;

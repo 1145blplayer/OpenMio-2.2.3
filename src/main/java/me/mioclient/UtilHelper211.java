@@ -23,6 +23,6 @@ public class UtilHelper211 {
     public static java.lang.reflect.Field a(java.lang.Class var0, java.lang.String var1, java.lang.Class var2) { return null;}
     public static int a(long var0) { return 0;}
     public static java.lang.String m$$wiGA7Mg3ju2KdFmgJpfnjwxxnXPGFj0soNmyXlu2ilJgC0b9UYaU1eRh0bmxq2YQEnPoabxrbbBkt660qt3avDNcp1dhcaHJW(java.lang.invoke.MethodHandles.Lookup var0, java.lang.String var1, java.lang.Class var2, int var3) { return null;}
-    public static me.mioclient.mixin.DuckStashFinder m$$A4yzS1sQNtxpcCuVzWjiVL9lseb7TEUOD0uLL4FODok7ScI7SvLw9rdkyvaAWwngyh4MaWG2AAry70XA5Uim9Nw7oSxoTScxT(int var0) { return null;}
-    public static me.mioclient.mixin.DuckStashFinder m$$f8T8GWPhDPDMtx3fBplF4NTRqxg1etjT16xWIEBogaj1W2wsOrFfWayMboHAsqwbMwmiYmU6YhH8DfTShcB8rmiKFh9ZZB5NK(int var0) { return null;}
+    public static me.mioclient.ducks.DuckStashFinder m$$A4yzS1sQNtxpcCuVzWjiVL9lseb7TEUOD0uLL4FODok7ScI7SvLw9rdkyvaAWwngyh4MaWG2AAry70XA5Uim9Nw7oSxoTScxT(int var0) { return null;}
+    public static me.mioclient.ducks.DuckStashFinder m$$f8T8GWPhDPDMtx3fBplF4NTRqxg1etjT16xWIEBogaj1W2wsOrFfWayMboHAsqwbMwmiYmU6YhH8DfTShcB8rmiKFh9ZZB5NK(int var0) { return null;}
 }

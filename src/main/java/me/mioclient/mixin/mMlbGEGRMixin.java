@@ -8,5 +8,5 @@ import org.spongepowered.asm.mixin.gen.Invoker;
 @Mixin({Entity.class})
 public interface mMlbGEGRMixin {
    @Invoker("getVelocityAffectingPos")
-   default BlockPos mio$getVelocityAffectingPos() { return null;}
+   BlockPos mio$getVelocityAffectingPos();
 }

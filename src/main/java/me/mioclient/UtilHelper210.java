@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public abstract class UtilHelper210 implements me.mioclient.mixin.DuckBorders, me.mioclient.mixin.DuckUI {
+public abstract class UtilHelper210 implements me.mioclient.ducks.DuckBorders, me.mioclient.ducks.DuckUI {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public me.mioclient.NotificationsHelper13 m$$F5cWXF0cADzHDT2JY46IUYOwPXE32vE5MxrMmLASdfpe0x7H5wA4gZ7YmZrWpbGQoxwLvkhrDIHYr0DGqTv6NAiR6DPaPhqNp;
     public me.mioclient.NotificationsHelper3 m$$ujQuJyGpZDQywZBVhAVeAzhhQUgYW70Az0A64YomKdmM6fPpjDOuvDoXlkcaojEOu2nzcaWq7rPaAjzzDKyS98i4pWpFGhRvX;

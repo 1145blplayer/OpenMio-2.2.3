@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class ObstaclePasserHelper implements me.mioclient.mixin.DuckBorders {
+public class ObstaclePasserHelper implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public Object m$$3CbcjM1f57OTnwHs9q8HjXDwiq52B7LNbGeGj1jwEDp9ossfTS4hwcsZQhwHSOvi06DLDoRQZl3jS42bFV1KCqDSV1BvqCZoO;
     public Object m$$ouc1uWUBoj6hi1q0uvMEZki27ZpP470KldeqF2uczpyaaa2WYricEWeHBU7td6VLaKGBK94kJsQq9TkOGB3QssKDLhCoaMm6m;

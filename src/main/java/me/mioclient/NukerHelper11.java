@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class NukerHelper11 implements me.mioclient.mixin.DuckObject9 {
+public class NukerHelper11 implements me.mioclient.ducks.DuckObject9 {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static me.mioclient.module.client.IRC m$$BIxDo4M1TYWRdDFDpkE3M7oKJMXYF0owQRr0xLMb1kECQNIQd95D2lDDGNTvnqvMpQKJwauMs6cQ3PZoLMoIwqNCjHyGg6feS;
     public java.lang.String[] m$$oRHJQWTrcmf8p7S7OrClvPCdl9sx2m3MiyV6YTaqEn1Mg8ahUxfHzfKu1iPlYTVDBpohy3N9exkz7FvKMSZgpqJCaBMKRYLbq;
@@ -13,7 +13,7 @@ public class NukerHelper11 implements me.mioclient.mixin.DuckObject9 {
     public NukerHelper11() { }
     public NukerHelper11(java.lang.String[] var0, java.lang.String var1) { }
     public void m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(io.netty.channel.ChannelHandlerContext var0) {}
-    public me.mioclient.mixin.DuckObject9 m$$U07Rr2ofjRcmUA6QhPzXslXNOFufwtMiGJG8TZchIFZaWxl3hMhO2YZrsAsNAVIaRCanwYWuiNYgWd6uEu76NduHoJDwCl2Hk(byte[] var0) { return null;}
+    public me.mioclient.ducks.DuckObject9 m$$U07Rr2ofjRcmUA6QhPzXslXNOFufwtMiGJG8TZchIFZaWxl3hMhO2YZrsAsNAVIaRCanwYWuiNYgWd6uEu76NduHoJDwCl2Hk(byte[] var0) { return null;}
     public byte[] m$$hMTBTUjMqExxvG5onCLFCGdCJAEZnuiCgBOlbCY7Hj7Pq4xgpywXm76h4tTUpcnqt5P775xvu3X5CCEZ7o5riE6AWY4V8FmUJ() { return null;}
     public short m$$Q75n5RmileGubHNqHGkJbYJ4Ow77tcQUkQSnSDzxJKuW6aW10e6T4w5Fd51GppdbFva1PrakU08a1M2eeKksAAVw5xT7meZ1z() { return (short)0;}
     public static net.minecraft.util.InvalidIdentifierException a(net.minecraft.util.InvalidIdentifierException var0) { return null;}

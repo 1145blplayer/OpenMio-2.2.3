@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class BaritoneHelper2 implements me.mioclient.mixin.DuckBorders {
+public class BaritoneHelper2 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public java.util.concurrent.locks.Lock m$$kKCoSXuDU3nqdSSSgGcTgLRzUZbmvBDU3G2mIKJxn6xGlbKQH43Vj8mKpoINFpYn5F4FUIEUuBE9aLSjCxSo4St3sD3phPuBz;
     public me.mioclient.module.exploit.NewChunks m$$HOdLGQSLMgiMLdpQG6smtawmktN5tzb3tRrOjfDkWlg0Q34aNcy85PROfMgQHGniL27iRMgYaBOuruBW0Ouw2DFAdNPj0vFOz;

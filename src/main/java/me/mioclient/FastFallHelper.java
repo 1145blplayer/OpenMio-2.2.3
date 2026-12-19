@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public abstract class FastFallHelper extends me.mioclient.NotificationsHelper3 implements me.mioclient.mixin.DuckBorders {
+public abstract class FastFallHelper extends me.mioclient.NotificationsHelper3 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public me.mioclient.IllegalDisconnectHelper m$$XXCZ5PLKxc87TkIP0TAHCk9DM9yeM1oCwc2OtqTh489BAfOyk4aoExb7gv4OSG8atHWfdOQmrcYyWeXYFNcSaBwSLNj7285l7;
     public me.mioclient.UtilHelper199 m$$bdaBGIj1xV1GzyjJ4fWeuFET0QAV9vJ9QcvKrMj1hFAvdfpgBVEQeN2gkE2RYu7Jbx2RnVXqfWMQMlEZD60yNiurKacwUmCRh;

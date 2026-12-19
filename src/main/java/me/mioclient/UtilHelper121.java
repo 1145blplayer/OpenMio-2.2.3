@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class UtilHelper121 implements me.mioclient.mixin.DuckBorders {
+public class UtilHelper121 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.UtilHelper121 m$$Mc7X6Qt1KuGyMzXi7QSjV3Z4HuzRa8xhMTo17hiYDHLVT2PUqgOGgudljFr8kFmnQ86Yf02lz7XqIzd3h4M1JaCnIBO4fc1KZ = null;
     public byte[] m$$Q3G8qbZXYkRfofDz4yUNDWqAzQ7DyBojbsH52lQeMmwpLezBJZYp7qi4GVj7Ea20I88hIdl54Lca5Csm9aZmXmgCejSTl7bC9;

@@ -7,7 +7,7 @@ public class AntiCyrillicHelper3 {
     public static final java.lang.Object[] a = null;
     public static final java.lang.String[] b = null;
     public AntiCyrillicHelper3() { }
-    public static me.mioclient.mixin.DuckObject9 m$$VNUxFdmTkySgC55SUm8AuE43GkoYdtoEdVCYZ8rZWUZMa5Mi3mcSOtw0aV4xhExsIlyZfemYIoxfdc4tghJwIOe7MEV6NfTGW(short var0, int var1) { return null;}
+    public static me.mioclient.ducks.DuckObject9 m$$VNUxFdmTkySgC55SUm8AuE43GkoYdtoEdVCYZ8rZWUZMa5Mi3mcSOtw0aV4xhExsIlyZfemYIoxfdc4tghJwIOe7MEV6NfTGW(short var0, int var1) { return null;}
     public static java.lang.RuntimeException a(java.lang.RuntimeException var0) { return null;}
     public static int a(long var0) { return 0;}
     public static void a() {}

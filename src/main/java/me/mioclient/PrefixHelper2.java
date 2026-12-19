@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public abstract class PrefixHelper2 implements me.mioclient.mixin.DuckBorders, me.mioclient.mixin.DuckUI {
+public abstract class PrefixHelper2 implements me.mioclient.ducks.DuckBorders, me.mioclient.ducks.DuckUI {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final java.awt.Color m$$VYuYFvgTgDn88J0KRrgbDsn0gfINxMapk6IV6ReTVQJeNgSE0Bh93VtyrtBHlNyXXPWoLFa6M0rGda8Xpx1GrNvw60Y0mFma9 = null;
     public static boolean m$$qdEdP6EKTXgue3ZmkKiYpGL6Uwg8ggCWG6CObuFSSCesIKxCfmFmhEEtyIo2DOZsp0aGfWyYiOSHHaKYMz4CkDXglbYIbJ0Dc;

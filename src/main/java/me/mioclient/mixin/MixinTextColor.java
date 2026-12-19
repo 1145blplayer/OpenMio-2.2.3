@@ -1,7 +1,8 @@
 package me.mioclient.mixin;
+import me.mioclient.ducks.*;
 
 import java.util.function.Supplier;
-import me.mioclient.mixin.DuckObject21;
+import me.mioclient.ducks.DuckObject21;
 import net.minecraft.text.TextColor;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;

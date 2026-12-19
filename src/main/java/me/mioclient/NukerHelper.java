@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class NukerHelper implements me.mioclient.mixin.DuckBorders {
+public class NukerHelper implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.module.render.Xray m$$Ijw7QuhYhPHuhj2961b9i8giKYX7r0ufguozFqZsMZZjYxItQ69ql00XC4ePLbltag6VPu6GTg9JRQ9gqSgnvJddGiFVZYsvV = null;
     public java.util.List m$$QI1YqbLFYxrG4pUIh3b6bWT8DnZXbByrm7gLti9vRP1pqprnClkAyyNuYLSR0nTW8xOhpWPFcA3BBBwU66Mf4Wi4OEZ2uiB3G;

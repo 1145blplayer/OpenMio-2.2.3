@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class UtilRunnable implements java.lang.Runnable, me.mioclient.mixin.DuckBorders {
+public class UtilRunnable implements java.lang.Runnable, me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public me.mioclient.module.render.Xray m$$HPQeYKO0JOQjQbgG0NZiRWYXmZbrVMjMF1TULIoklwlxVLM2Y5YK871mtoCtsc1Ltzumh0DPCzXtmpi7tuDD8aSVKTymrmDSP;
     public long m$$5ba8jkqppTYXt6RKPZpaEkU0jJzeAuOPkTV2ixFvUknCEZgyeyXbU8zb7sAq5ajs5lLkvCphDUnOwlcazu3Sqma4LiFhZ3SX3;

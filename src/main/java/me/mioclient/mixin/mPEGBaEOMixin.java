@@ -10,5 +10,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 public interface mPEGBaEOMixin {
    @Accessor("fixedTime")
    @Mutable
-   default void mio$setFixedTime(OptionalLong var1) {}
+   void mio$setFixedTime(OptionalLong var1);
 }

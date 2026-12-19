@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class UtilHelper70 implements me.mioclient.mixin.DuckBorders {
+public class UtilHelper70 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static me.mioclient.module.render.Xray speedmine;
     public me.mioclient.SpeedHelper9 m$$BOl34BcGZ39uVDGN5izvSB7PCgXuSq1VUWZDTx0lsOFEtVn5u4hRRqfmW5wggTnfmK7LMWjjiWSXo80Y4SE7PY9dRXBU73CSI;

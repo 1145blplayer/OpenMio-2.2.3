@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class UtilHelper104 implements me.mioclient.mixin.DuckObject10 {
+public class UtilHelper104 implements me.mioclient.ducks.DuckObject10 {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final net.minecraft.util.math.BlockPos.Mutable m$$n6NltfX2X629towtnLo068OPWDlqrisvrUBgDGqyw9LknXyx4sJY4CrqrlvGeFkla5fntREjblwMXYB9Qm3dXkbuY6LrfCuUG = null;
     public static me.mioclient.module.exploit.NoMineAnimation m$$Tp51MiDFTcoSJbuRRMLenwZQdb3MEigl4jR2DPp48e6CyGQBNjRyvWDB0eqiQwyt5GuEswUz86lKb7hko40B9MRlczgUxuAK8;

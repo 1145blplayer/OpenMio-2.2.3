@@ -1,7 +1,8 @@
 package me.mioclient.mixin;
+import me.mioclient.ducks.*;
 
 import com.mojang.authlib.GameProfile;
-import me.mioclient.mixin.DuckObject25;
+import me.mioclient.ducks.DuckObject25;
 import net.minecraft.client.network.PlayerListEntry;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;

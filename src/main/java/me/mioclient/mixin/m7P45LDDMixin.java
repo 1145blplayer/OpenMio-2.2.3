@@ -8,5 +8,5 @@ import me.mioclient.module.Delay;
 @Mixin({MobSpawnerLogic.class})
 public interface m7P45LDDMixin {
    @Accessor("spawnDelay")
-   default int getSpawnDelay() { return 0;}
+   int getSpawnDelay();
 }

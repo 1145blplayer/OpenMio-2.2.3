@@ -1,7 +1,7 @@
 package me.mioclient;
 import java.util.Collection;
 
-public class NotificationsHelper3 implements me.mioclient.mixin.DuckReplenish, me.mioclient.mixin.DuckReplenish2, me.mioclient.mixin.DuckUI {
+public class NotificationsHelper3 implements me.mioclient.ducks.DuckReplenish, me.mioclient.ducks.DuckReplenish2, me.mioclient.ducks.DuckUI {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public java.util.ArrayList m$$PPzyYYvzuivZyqqU1r4dzNTcXgInjmLOSWDN0TWhwkTByM4Pjv8nblvfs88X5XQS24ZYYgMEw3hB8S62c0kDCWjCoRWx3rci3;
     public me.mioclient.NotificationsHelper2 m$$OUe5VgomtzDqK24TBZ94ZmS9tuFZUC324C2CL9epkF1uLbfV60xGrTuO6OuyhQIW7InVtUPUfNPd7jNNLGlpTC0pL5NgZKv29;
@@ -30,18 +30,18 @@ public class NotificationsHelper3 implements me.mioclient.mixin.DuckReplenish, m
     public int getY(int var0) { return 0;}
     public int getX(int var0) { return 0;}
     public void m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(double var0, double var1, int var2) {}
-    public boolean m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(me.mioclient.mixin.DuckUI var0) { return false;}
+    public boolean m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(me.mioclient.ducks.DuckUI var0) { return false;}
     public void m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(net.minecraft.client.gui.DrawContext var0, float var1, boolean var2) {}
     public void m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(net.minecraft.client.gui.DrawContext var0, net.minecraft.client.util.math.MatrixStack var1, double var2, double var3) {}
     public void m$$VNUxFdmTkySgC55SUm8AuE43GkoYdtoEdVCYZ8rZWUZMa5Mi3mcSOtw0aV4xhExsIlyZfemYIoxfdc4tghJwIOe7MEV6NfTGW(double var0, double var1, double var2) {}
-    public boolean m$$VNUxFdmTkySgC55SUm8AuE43GkoYdtoEdVCYZ8rZWUZMa5Mi3mcSOtw0aV4xhExsIlyZfemYIoxfdc4tghJwIOe7MEV6NfTGW(me.mioclient.mixin.DuckUI var0, int var1) { return false;}
+    public boolean m$$VNUxFdmTkySgC55SUm8AuE43GkoYdtoEdVCYZ8rZWUZMa5Mi3mcSOtw0aV4xhExsIlyZfemYIoxfdc4tghJwIOe7MEV6NfTGW(me.mioclient.ducks.DuckUI var0, int var1) { return false;}
     public boolean m$$HF6xcp0tb4bRXiB1EXcTEHaNi5cBmGg2yStyyaxeBxioFrqtzkvHzkRpLiE7Erm19nrVaCKZMYCFGdtMDhWoWvb2QbVp1mQv2(int var0) { return false;}
     public void m$$lnDF2xI8YidbRK8zBib8oQvfxCnz43Uhz3dOw8j4F2C4YWOxfO5UE5QjNx4ZhiXBvIDFC1Y5ip7irevRiUZ7hWpHoF9cwCqQL(boolean var0, int var1) {}
     public void m$$hDMsM3tDFnD4jD14XsgHo5oPy6uUllEoQeWknfaChhCiKma3TJQlpjRShkHrE44MJDmjpsTbFUQf5NX3NcSeqPWQDRMiIzUXA(boolean var0, int var1) {}
     public java.awt.Color m$$usnzfPeWGy6iAn1uPJLR6UgsJVhf38ORt1lPLe11bmnTdwQdPcmX3d47CHJiqfOhVCdu73R8QDlxYkQQkQDkuxD5AsqWq6mRg(java.awt.Color var0, int var1) { return null;}
     public boolean m$$U07Rr2ofjRcmUA6QhPzXslXNOFufwtMiGJG8TZchIFZaWxl3hMhO2YZrsAsNAVIaRCanwYWuiNYgWd6uEu76NduHoJDwCl2Hk(double var0, double var1) { return false;}
     public void m$$U07Rr2ofjRcmUA6QhPzXslXNOFufwtMiGJG8TZchIFZaWxl3hMhO2YZrsAsNAVIaRCanwYWuiNYgWd6uEu76NduHoJDwCl2Hk(double var0, double var1, int var2) {}
-    public boolean m$$U07Rr2ofjRcmUA6QhPzXslXNOFufwtMiGJG8TZchIFZaWxl3hMhO2YZrsAsNAVIaRCanwYWuiNYgWd6uEu76NduHoJDwCl2Hk(me.mioclient.mixin.DuckUI var0, int var1) { return false;}
+    public boolean m$$U07Rr2ofjRcmUA6QhPzXslXNOFufwtMiGJG8TZchIFZaWxl3hMhO2YZrsAsNAVIaRCanwYWuiNYgWd6uEu76NduHoJDwCl2Hk(me.mioclient.ducks.DuckUI var0, int var1) { return false;}
     public void m$$U07Rr2ofjRcmUA6QhPzXslXNOFufwtMiGJG8TZchIFZaWxl3hMhO2YZrsAsNAVIaRCanwYWuiNYgWd6uEu76NduHoJDwCl2Hk(char var0) {}
     public java.util.ArrayList m$$rwuz7ZHwYGVDWQlTbDIJVYVGYA6cg13El8ZsdKbnmxFVePxKqXUKHloiktJujDxACraUOlIMGW8eegrSUxApGBmIhtLte8udO(int var0) { return null;}
     public void m$$VQeBiYQFF92st4KpYnl7JJZWvgzGjBP4Dd9SFTh4QWYtzxAIcX5Qp3MUZowrwkKm0ljNF9ZAlkex9P3KyEVeoeW2idm8qJEa8(int var0) {}
@@ -55,7 +55,7 @@ public class NotificationsHelper3 implements me.mioclient.mixin.DuckReplenish, m
     public void m$$6fJZp9jdNDT0KjYdk0BomWa7i4ZYhmnBUwzzPxgVyIzMJiF6knxsrEudeckPQxXuwQTguWnqDttBwlOJTMJ2PvMeg7zvGRm7Q(int var0, int var1) {}
     public boolean m$$6fJZp9jdNDT0KjYdk0BomWa7i4ZYhmnBUwzzPxgVyIzMJiF6knxsrEudeckPQxXuwQTguWnqDttBwlOJTMJ2PvMeg7zvGRm7Q(double var0, double var1) { return false;}
     public void m$$iK6ojmsjDNEfehmBJkR8efXe0k29iZK9M1HuGOgHvoFklU83Vci7MNcwW7P3gtkK3Ua45fjgDZ0yKF1C6PN1Lot0NAPgbDj2j(int var0) {}
-    public void m$$iPAY2r3aKrJLeD27TI8TDYnGAi0X9Y9uzuzEd8V4HE8fBXaIQqMiDq3A6jLBAgwK76X2ThJIe0IHHwk2vCWJO9eEinoP0dGZN(me.mioclient.mixin.DuckUI var0) {}
+    public void m$$iPAY2r3aKrJLeD27TI8TDYnGAi0X9Y9uzuzEd8V4HE8fBXaIQqMiDq3A6jLBAgwK76X2ThJIe0IHHwk2vCWJO9eEinoP0dGZN(me.mioclient.ducks.DuckUI var0) {}
     public int m$$hXF9Wica9zBZra21yH7jvRILZV3NL1s1tn9k83EJ1cXMIssxQ12KyDEFnOA2kEduqS1D7d6n67KLulHSKFZhhzV5bniUilG1G() { return 0;}
     public void setX(int var0, int var1) {}
     public void setY(int var0, int var1) {}

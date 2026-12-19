@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class HoleSnapHelper7 implements me.mioclient.mixin.DuckBorders {
+public class HoleSnapHelper7 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public java.util.List m$$U3yJAlGhTF8f2VgtWnVxTBGe1nGp9oPGrITLtZf942VZHXvdaFbrqw19UUo5kp6YP9p7uUY9FWfI7gy2Kcbj6iAvPvSg7hLWK;
     public boolean m$$J2Gu4LzystfzP37Cc8CWN2evt0aV5DuD0q1NczvaAjyxo1jNKapJH8dbAVVJjyB9yJtpenCnNo61a2T0suTRE5GjxWvJ2hEUi;

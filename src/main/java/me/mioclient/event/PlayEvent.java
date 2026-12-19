@@ -1,7 +1,7 @@
 package me.mioclient.event;
 
 import net.minecraft.client.sound.SoundInstance;
-import me.mioclient.mixin.DuckObject16;
+import me.mioclient.ducks.DuckObject16;
 import me.mioclient.module.player.FastPlace;
 
 public final class PlayEvent

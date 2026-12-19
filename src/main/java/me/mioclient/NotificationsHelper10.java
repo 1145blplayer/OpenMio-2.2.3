@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class NotificationsHelper10 implements me.mioclient.mixin.DuckBorders {
+public class NotificationsHelper10 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final net.minecraft.network.message.MessageSignatureData m$$8Bm4UPmKd41vpxP368fjeVYfJ9YwShsr4iIJwWY4SMjndAIm2xvRPBBgVkbMv9lml1qBune9KLTTjGcYlyFP53Aa8pgUXJipU = null;
     public static final me.mioclient.module.client.Notifications m$$jqPQvrp7sym3dFNMRp19dgxiiFtwpcz4E7KrSFTq1nLOpex2F2TjymmVvJpyx89IuWdTzPHMLhYFzOJblW0tmJYtvM8d3jRsj = null;

@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class BreakHighlightHelper2 extends me.mioclient.NotificationsHelper7 implements me.mioclient.mixin.DuckArmor, me.mioclient.mixin.DuckBorders {
+public class BreakHighlightHelper2 extends me.mioclient.NotificationsHelper7 implements me.mioclient.ducks.DuckArmor, me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.module.client.Colors m$$Hwnm86yb11ID3LcoFwvDQd0gnYKIYI8FRZeSbZjAgIWWO2GU9VpZNwPBTFdQYlvF3k6C3GVoZZ961hUknoZ6b39BLf0bQLxcK = null;
     public static final me.mioclient.WelcomerHelper9 m$$GdBSYrdWbvVLSd7G6OCfIccpbSILobRl6Bo6bob08BSVDMRiCdxeuEAnaPxNPuaMHMLXtwws76RyAS27ULTMncycNwtXmf1hR = null;

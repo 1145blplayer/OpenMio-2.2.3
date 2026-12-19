@@ -20,6 +20,6 @@ public class KeyPearlHelper2 {
     public static java.lang.reflect.Method a(java.lang.Class var0, java.lang.String var1, java.lang.Class var2, int var3, java.lang.Class[] var4) { return null;}
     public static int a(long var0) { return 0;}
     public static java.lang.String m$$HBo4EmP2ab42gSeaCKmVBDWFFUR0h5BcEj8zvZPvN2o5PkgitwrS9OvmWpfAiQN5iQFY2dDahJTGqHNdBa89tXmUP5jG0eNUX(java.lang.invoke.MethodHandles.Lookup var0, java.lang.String var1, java.lang.Class var2, int var3) { return null;}
-    public static me.mioclient.mixin.DuckSelfWeb m$$FnM901iotyJ8np5OZHJVIeWgerQzTx4cen7MoBqv14rnLzOxeKKKjyIxTwvqoQogEuOoO6EDnpVS8XdJljF3dEl073OXGxQuk(int var0) { return null;}
-    public static me.mioclient.mixin.DuckSelfWeb m$$y9DltqYTcck5lHmxoXbH6bZh1JIBsV9cGoeGckOFkblOtul0srYNJ2qGI2uQmAOcF6qXajZkPWaDPr2zjA26VdpC8BB5k3mju(int var0) { return null;}
+    public static me.mioclient.ducks.DuckSelfWeb m$$FnM901iotyJ8np5OZHJVIeWgerQzTx4cen7MoBqv14rnLzOxeKKKjyIxTwvqoQogEuOoO6EDnpVS8XdJljF3dEl073OXGxQuk(int var0) { return null;}
+    public static me.mioclient.ducks.DuckSelfWeb m$$y9DltqYTcck5lHmxoXbH6bZh1JIBsV9cGoeGckOFkblOtul0srYNJ2qGI2uQmAOcF6qXajZkPWaDPr2zjA26VdpC8BB5k3mju(int var0) { return null;}
 }

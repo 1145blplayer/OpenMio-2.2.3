@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class UtilHelper131 implements me.mioclient.mixin.DuckArmor {
+public class UtilHelper131 implements me.mioclient.ducks.DuckArmor {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.AutoToolHelper5 m$$rCPie9d9x3Lo97OaeDBAmbyDGVzZZ9YYqBIakAdBq2scGuFaAWiAgk80UY4ziZFkEYcZtIkbtX34nPnsnzceijjIOdtfig8MI = null;
     public java.util.Map m$$Ynr1vFJawXYMkUv0PPNZoYAd10uLHoV0KI6XuNwFMfo5S8p1WNkG38mbJGZfc7qyD833g3OPhvXPdOYhqYE89KlU7HSX1pRY9;

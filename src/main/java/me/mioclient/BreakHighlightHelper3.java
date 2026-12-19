@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class BreakHighlightHelper3 implements me.mioclient.mixin.DuckBorders {
+public class BreakHighlightHelper3 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.module.render.Xray m$$ZRw9XEM5FfcbXvcoPx5gFaz8tjpsIIjw3M22047HaGg1Wxti0LvB8sEep8rxfNBkfX5lEMtKIYNgLb2fQsfrsEweRIKt2JFax = null;
     public static net.minecraft.item.ItemStack m$$29Lf3LIJM0BIYdZNzwHHpCtbtuWE6TKZsQbOHcp8MztNBmIlN4icuATGJ6RxebOAEk5Gv9G01OB50h3AGhy58sQLC7x6wm6Z0;

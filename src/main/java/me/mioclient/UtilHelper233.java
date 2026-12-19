@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class UtilHelper233 implements me.mioclient.mixin.DuckObject22 {
+public class UtilHelper233 implements me.mioclient.ducks.DuckObject22 {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static boolean m$$sFR9J58TiJt4SURJ4nPz12Se4pOkKJ7iYN4CS9EKKCzEW3kX8BPpBjbC0BmWqYKthnRisC655iBqC8chjCpxsFbfOThA5LcU9;
     public static java.lang.reflect.Constructor m$$Jz3nrtaDEHNswJwHLVIjIlmVHZLIhFXpLRuMvUz3KhkfMoKNyUCwYAN4g2BJ29j4ySn69veD45bDR3j6eobkveXSqv8gPIjhr;

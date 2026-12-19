@@ -1,4 +1,5 @@
 package me.mioclient.mixin;
+import me.mioclient.ducks.*;
 
 import me.mioclient.UtilConsumer2;
 import net.minecraft.client.render.VertexConsumerProvider;

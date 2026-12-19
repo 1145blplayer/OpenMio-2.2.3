@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class BaritoneHelper3 implements me.mioclient.mixin.DuckBorders {
+public class BaritoneHelper3 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public me.mioclient.module.exploit.NoMineAnimation m$$otewyYZ7ZBRPuMKTd6J8UEUDYHCRg2GKlf6JNm0uKTtMBUQrnSnNyShdIpXTF4g8zTXouzg4hDZqDSNkq3UiMvOakhi1J5P8c;
     public boolean m$$vhmWxZZXrM6Qj1Ldc7g3vPi2W4X37M4joxi9bUfPKwPcUVwDJEuL0xmhAWKqbNbvCEGqbfwXaPmQ50GluiqYGISbM2RppUSSu;

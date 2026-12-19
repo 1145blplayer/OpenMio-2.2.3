@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class AutoMountHelper2 implements me.mioclient.mixin.DuckBorders {
+public class AutoMountHelper2 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static me.mioclient.module.exploit.NoMineAnimation m$$Tp51MiDFTcoSJbuRRMLenwZQdb3MEigl4jR2DPp48e6CyGQBNjRyvWDB0eqiQwyt5GuEswUz86lKb7hko40B9MRlczgUxuAK8;
     public static boolean m$$SJ9Rt5MncvMPewN442Tk7LhHhGf1JxLH6BglOSX4v6efaTTjauH3kWs03UPLWXNsfGUVQeSdodpLorjsEnq6VsvlcYXuuaeBS;

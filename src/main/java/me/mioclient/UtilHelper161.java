@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class UtilHelper161 implements com.mojang.brigadier.arguments.ArgumentType, me.mioclient.mixin.DuckBorders {
+public class UtilHelper161 implements com.mojang.brigadier.arguments.ArgumentType, me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public java.util.function.BiPredicate m$$ZuBRedSvg2vZNbjw0oWUYtMytZUDOXa47kuBcrtin8su9PIZ64xtjVRVnJRUB6pj9PyQjcOtMo33KRWCgx74W96A1HnDNJ2gM;
     public net.minecraft.registry.Registry m$$1jOWsTPtmbJw41RuZ4W3HsnOh1UrckOKRyWBrJ2dTlnNzMWmXIoAwZsov6KCypcHhvjIkeyolQqDs34vtSdJ8oD9yR8jOJlp0;

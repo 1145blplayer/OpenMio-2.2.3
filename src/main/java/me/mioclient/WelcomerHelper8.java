@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class WelcomerHelper8 implements me.mioclient.mixin.DuckBorders {
+public class WelcomerHelper8 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public java.util.Queue m$$BBzyUSxNXjitj9xUjaeWbohVegyWiT8DvGb4pkz22SD5V0PDLmSDdj8LMg45sZ8ICjuzYJcXGEnbhBTORoIO9H71Nudd1dRQs;
     public me.mioclient.module.movement.Warp m$$aoPFkmY8Iz42cyzr8C5kEePTYDithjPeR31mjQezNvcWjG5z4W1Ov5O6Cndi7cMdHdRd0dJtDbbgNkxhj5jL0fb1SBG6oaoVz;

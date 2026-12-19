@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class UtilHelper65 implements me.mioclient.mixin.DuckESP {
+public class UtilHelper65 implements me.mioclient.ducks.DuckESP {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.UtilHelper65 m$$8VFVsq0Jn4BNj3DsLExNzTpwRCpONxaa3EBvZ3uajCkTr5nC0CGQJwt1m2vXLtixEA2gOEK7EexYBd43PiYGxVg9D61Lf4NRY = null;
     public me.mioclient.IllegalDisconnectHelper2 m$$clKbhx0YyKO9RhJuQSCTziCkgm7eBhC3HWOroHSjgC02K918dfgfC2rOoydkoRhmqEgC08DpahHTwvS0TRAdcaDVCoUyv5ZKs;

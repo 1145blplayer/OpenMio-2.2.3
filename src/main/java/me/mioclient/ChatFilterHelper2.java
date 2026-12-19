@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class ChatFilterHelper2 implements me.mioclient.mixin.DuckArmor, me.mioclient.mixin.DuckBorders {
+public class ChatFilterHelper2 implements me.mioclient.ducks.DuckArmor, me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static me.mioclient.module.misc.ChatFilter2 m$$RvT3cDtLT4arHgXAKIPjrLZO1uBuIIFfeE6nkvuu1r6XuhcDfDIdgD2hPfF4xf3XMj5SoNnFXbQ5d0kr9YJCzJ22vmWoGn7t0;
     public java.util.List m$$Jq4VaepZnFmEW0Wd27xBLp5R1WsLFj5OUKdOBpeCkJTC888xDPzT8BbBgw0WBEPEeqFa4pPjnSN4jHhPnQEde79scBOviU0zJ;

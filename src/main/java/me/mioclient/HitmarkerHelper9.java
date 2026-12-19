@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class HitmarkerHelper9 implements me.mioclient.mixin.DuckBorders {
+public class HitmarkerHelper9 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.module.player.Scaffold swing = null;
     public static me.mioclient.module.combat.Range m$$CGDL7Mvqcd3EGG6xy2sO58KMrdn9bAQ8ARdNe897nitd5mHb4nyvP2Hr5d6RIZ5cfTEisXDLBx0POoX3ue2jxlLuP03yw2Gdg;

@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class FastWebHelper implements me.mioclient.mixin.DuckBorders {
+public class FastWebHelper implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.NotificationsHelper19 m$$8ZVemEIz92xIJsE7BHkTDsoz9Vcv7kic1q3lMOCD36XCvyHjc7DrnEGWOqkO3xptaOFi64cLjVHQhnjl4YGN26Py8fLJPzgnZ = null;
     public boolean m$$K9IuUbcvLsxEGQGvOkSV8eXXHjSr2wZwY7sdtLVzcVMGCxcblvpLDG7R6fTb6CXAxG5dAkO0RRrallYMi0GMkBCXZIIDyll1J;

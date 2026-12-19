@@ -1,6 +1,6 @@
 package me.mioclient.feature;
 
-public class Feature implements me.mioclient.mixin.DuckBorders, me.mioclient.mixin.DuckReplenish2 {
+public class Feature implements me.mioclient.ducks.DuckBorders, me.mioclient.ducks.DuckReplenish2 {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public java.lang.String m$$O9VdgwS9wXKP3mnKZ1KdZUVz9Vwj3LdbVtkSdiroNC62Xn4MV8zFUlZfcUhSVlBMxXP8Gewc5Zk9ECiiiMcWUuWhslR9gxNVP;
     public java.lang.String m$$3p7t07HFfQhhPeIzo51Vrab0JGrwd73SFr7EoQwxr1Mfye8wukWbKzL1WDMjaVxhZRFes7nnqRkUFwpugSRswrnx4a7uuTY3T;
@@ -29,5 +29,5 @@ public class Feature implements me.mioclient.mixin.DuckBorders, me.mioclient.mix
     public boolean isDescriptionPresent(int var0) { return false;}
    public boolean m$$boSDDsnld9fpfI2CRgKHgbDs8IDUChFQx4u41dIxUQqbHFB7q7U49ZQqHgtfyR92qixZIWZtzmz4QKTOg7Px7NCDSmsciXVvN() { return false;}
    public net.minecraft.text.Text m$$IY50PTNA4tWJl1HXAkpsWybaNO83dt7OhCDWsz4WSbcCQ6lpZyOf1yjxaMIjbNW3F4wL5yGVdJtpvysZ7t2RT90VuLljL08CF() { return null;}
-   public me.mioclient.mixin.DuckReplenish2 m$$usnzfPeWGy6iAn1uPJLR6UgsJVhf38ORt1lPLe11bmnTdwQdPcmX3d47CHJiqfOhVCdu73R8QDlxYkQQkQDkuxD5AsqWq6mRg(java.lang.String var0) { return null;}
+   public me.mioclient.ducks.DuckReplenish2 m$$usnzfPeWGy6iAn1uPJLR6UgsJVhf38ORt1lPLe11bmnTdwQdPcmX3d47CHJiqfOhVCdu73R8QDlxYkQQkQDkuxD5AsqWq6mRg(java.lang.String var0) { return null;}
 }

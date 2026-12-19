@@ -8,5 +8,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({Type.class})
 public interface mgl3EfLeMixin {
    @Accessor("map")
-   default Int2ObjectMap getKeyMap() { return null;}
+   Int2ObjectMap getKeyMap();
 }

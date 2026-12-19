@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class WaypointsHelper2 implements me.mioclient.mixin.DuckReplenish2 {
+public class WaypointsHelper2 implements me.mioclient.ducks.DuckReplenish2 {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public double m$$f1ZwwufzcTZh7XXsafnDsPPxF5Cn8fewLihESsMqtiwHJuMlGmXhKrqyTKoRRYwTRJZiTd9LgF3DSEw1KodXvHKPvEsffY4TG;
     public double m$$HdQQMzEgU0BhD2vPIhw5FTw6opo3xVGDBXpkayL6f0FqyjfQGtNljqIOpr0W14wISekjPDIR37JOInVmjjgO0qGi67GvQELl6;
@@ -52,5 +52,5 @@ public class WaypointsHelper2 implements me.mioclient.mixin.DuckReplenish2 {
     public int m$$iZO2sk3H8Aif7BkcbmDpmLgs6jT8mVxZKOwkTKlwOYhHe9iBcKbPsqfb17keJWAD4CYWQ8QXmaGqIAYjG8jJvLEssHzSpJ5vA() { return 0;}
     public java.lang.String m$$kergExhnNSd3krNItbrWSQPjjSp4SBFVuUGQukSjnU4wP52pGeW8bvhDozGe08i7qxrA72vnRX7cmzM5IBdkcpU1gBIHo6S80(int var0) { return null;}
     public static java.lang.String m$$deTFm4cV278CSJvJPqldMa2zn5CtvCez4iKmV9sGl5KlOJWZgj4RK6kULlGBMnEKBHc56hwCiwf9zsR7oNby6aAku0cAmOPUF(java.lang.invoke.MethodHandles.Lookup var0, java.lang.String var1, java.lang.Class var2, int var3) { return null;}
-   public me.mioclient.mixin.DuckReplenish2 m$$usnzfPeWGy6iAn1uPJLR6UgsJVhf38ORt1lPLe11bmnTdwQdPcmX3d47CHJiqfOhVCdu73R8QDlxYkQQkQDkuxD5AsqWq6mRg(java.lang.String var0) { return null;}
+   public me.mioclient.ducks.DuckReplenish2 m$$usnzfPeWGy6iAn1uPJLR6UgsJVhf38ORt1lPLe11bmnTdwQdPcmX3d47CHJiqfOhVCdu73R8QDlxYkQQkQDkuxD5AsqWq6mRg(java.lang.String var0) { return null;}
 }

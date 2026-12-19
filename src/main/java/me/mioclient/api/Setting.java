@@ -1,6 +1,6 @@
 package me.mioclient.api;
 
-public abstract class Setting extends me.mioclient.feature.Feature implements me.mioclient.mixin.DuckArmor, me.mioclient.mixin.DuckObstaclePasser {
+public abstract class Setting extends me.mioclient.feature.Feature implements me.mioclient.ducks.DuckArmor, me.mioclient.ducks.DuckObstaclePasser {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public java.lang.Object m$$UD7ROvfds8eSLXTG6vFB5dMAk03jHsUBu1KaB53SssE88CDOeckX81eRT6PjPm2YrQ9SGBl2MktJN9NQCcSyIDqosm1lM6S7x;
     public boolean m$$QzyO75BWAHSyMpKH6o7M5DpYvhzz6EIFlyvNoxPBj1nFx2ShOGUecYvOWZjPNmLYde5ZzjmORxDuEj2OkaAUMxUHQnzDWXBVC;

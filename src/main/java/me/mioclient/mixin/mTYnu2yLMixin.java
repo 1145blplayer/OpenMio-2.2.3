@@ -8,5 +8,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({GameRenderer.class})
 public interface mTYnu2yLMixin {
    @Accessor
-   default Pool getPool() { return null;}
+   Pool getPool();
 }

@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class AutoFishHelper implements me.mioclient.mixin.DuckBorders {
+public class AutoFishHelper implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public java.util.Map m$$CcC7E4SRCUvTlOtGpVkncB1A0oTR1JSyZMwbUyDT5xMb1FIYsOerG7p31s0cUes8lAX7sJR0UAs1ENnfCFl0gaqNaZVwWoHrp;
     public net.minecraft.util.math.Box m$$4RR1pjK4bvoTmYmwvz5pBPo0soId8IntjV9JvSzV0gsLZcB1ZyXj6cO1iSKIY3vzfzvTqH0Et6eGDUD9Mh7AdowOW89buCk0q;

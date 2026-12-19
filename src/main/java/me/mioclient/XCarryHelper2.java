@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class XCarryHelper2 implements me.mioclient.mixin.DuckBorders {
+public class XCarryHelper2 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.module.exploit.NoMineAnimation m$$ibPIZQiZHCc9JDYtg1mKxvtglGEiF3nQG7qBxxMjiQCbVABIwLGc95w4F26FbI1kU8ZMHnxHueeEkpUU2vi0R7PgW6USVh27s = null;
     public java.util.List m$$ZlE9YyzXl24qHfpRVD5CnCtV6TJwnrOnqEqCBiodxdd67S94bnE40qOYY85KCXlp65M8DgTmBw32vWkU8Aq9tk0YnP8hrN0k7;

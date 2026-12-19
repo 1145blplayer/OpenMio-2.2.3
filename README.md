@@ -32,7 +32,7 @@ src/main/java/
 │   ├── feature/      Feature / Command base classes
 │   ├── loader/       Globals
 │   ├── module/       147 modules (client / combat / exploit / misc / movement / player / render)
-│   ├── mixin/        225 mixin classes (58 live, 167 compile stubs)
+│   ├── mixin/        58 mixin classes
 │   └── *.java        1141 decompiled Helper / Mode / Predicate / Enum_* shims
 ├── baritone/            Baritone API stubs
 ├── com/jagrosh/         vendored discordipc
@@ -47,8 +47,6 @@ libs/mio-v2.2.3-loader.jar   original obfuscated loader — compileOnly + runtim
 - 147 modules registered across 7 categories; ~150 restored real names (Aura, BedAura, AutoCrystal, Speed, Scaffold…), the rest remain `m$$<random>`
 - Module / command description strings recovered from the second-layer `b/c(int,int)` decryptor
 - 58 mixins keep real `@Mixin` / `@Inject` targets
-- 167 mixins failed to decompile and exist only as signature stubs; they are still registered in `mio.mixins.json`, which makes Fabric Mixin abort startup with `missing an @Mixin annotation`
-- Several `@Accessor` / `@Invoker` methods were decompiled as `default` methods with empty bodies and must be declared `abstract` before Mixin will accept them
 
 ## Runtime
 

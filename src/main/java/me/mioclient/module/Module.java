@@ -1,7 +1,7 @@
 package me.mioclient.module;
 import java.util.Collection;
 
-public class Module extends me.mioclient.feature.Feature implements me.mioclient.mixin.DuckArmor, me.mioclient.mixin.DuckReplenish, me.mioclient.mixin.DuckBorders, me.mioclient.mixin.DuckFireworks {
+public class Module extends me.mioclient.feature.Feature implements me.mioclient.ducks.DuckArmor, me.mioclient.ducks.DuckReplenish, me.mioclient.ducks.DuckBorders, me.mioclient.ducks.DuckFireworks {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public me.mioclient.AntiSpamMode2 m$$6VJBCIUJtCK1UmG823rlqYMnQEqnrOPUlVjIW4FvRdO8LuH0sJcFiCLC5YPw5KszjLTbzIbdFP1bKolNfoazSmzk77YmcOGW1;
     public java.util.List m$$1sOCcTvY9bKrHtctf4tJkRGMFNquAfFAGMwqcAIFd0rpqtzV2pTSoNAG8QQF3hbdZVOdsdVRRWcdbmlDGQ7YwLk1nxG3yGtjh;

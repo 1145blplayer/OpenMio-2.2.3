@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class PrefixHelper11 implements me.mioclient.mixin.DuckBorders {
+public class PrefixHelper11 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final java.nio.file.Path m$$dJRHlW2HKSnwTj3TMuuIfuHE1Fjk45tSF2PZfCUi5KhtXbEEYHvJf3JsC56nRF5QlgkEak3Gr2Ll3WzaExURuC4S3CWlC5SCS = null;
     public static final java.nio.file.Path m$$EcDURsPSgIu1oYF2agI7bQWlsuxqYwM5OnJJUo4dNH4WNJXsB1gb59849F6790Ugvg0KMzL7yxKh5Do6B67wHJfyHo3TnweJW = null;

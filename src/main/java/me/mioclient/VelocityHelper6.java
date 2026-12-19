@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class VelocityHelper6 implements me.mioclient.mixin.DuckBorders {
+public class VelocityHelper6 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.SpeedHelper9 m$$0bwHdhCPRHqOnA7dN0SCBzR8LTRF26jYUHAxj8PaN5OntNbM7tvOlAybfhowZDd66IH3DFlckdLyH9KjlACVKP7GiOlI7DN3x = null;
     public static boolean m$$dhMEPreXgCyCN8MEA2vaCuz99uMEwVZM6WpmsmXihq4dTelfK2k1WYuYpuBPcpn0hOx7IYFgXJMOrcxRsZuK5nPoT9aEarGMs;

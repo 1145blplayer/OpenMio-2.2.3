@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class BackgroundHelper implements me.mioclient.mixin.DuckBorders {
+public class BackgroundHelper implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.BackgroundHelper m$$zk9yJWy8Cs7ANpEvtMQRvXlCNCRZxhr8NIJq4X4tBdUww03OfaeRoPvEO3Lsg2nQnPW0c4J89vLKpg6dBYgD5lOlMLOn22lUv = null;
     public static float m$$jtFauoe6ytwsCqMVj75BsceyoIr6knC9uLcnURw4RD2c3ScSs0IdXOtbz2FAHRyXYTq2dlMXTRIYKLiwpnofwgNwlSUkmlB70;

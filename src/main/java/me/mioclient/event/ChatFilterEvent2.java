@@ -1,7 +1,7 @@
 package me.mioclient.event;
 import me.mioclient.UtilHelper234;
 import me.mioclient.XCarryHelper;
-import me.mioclient.mixin.DuckObject6;
+import me.mioclient.ducks.DuckObject6;
 
 public class ChatFilterEvent2
    extends Event {

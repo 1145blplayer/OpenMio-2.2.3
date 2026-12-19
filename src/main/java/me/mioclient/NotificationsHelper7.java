@@ -22,9 +22,9 @@ public class NotificationsHelper7 extends me.mioclient.ModuleListHelper2 {
     public static int a(int var0, long var1) { return 0;}
     public static java.lang.reflect.Field k(long var0) { return null;}
     public static java.lang.Class j(long var0) { return null;}
-    public me.mioclient.mixin.DuckReplenish2 m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(java.lang.Class var0) { return null;}
-    public boolean m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(me.mioclient.mixin.DuckReplenish2 var0) { return false;}
-    public boolean m$$U07Rr2ofjRcmUA6QhPzXslXNOFufwtMiGJG8TZchIFZaWxl3hMhO2YZrsAsNAVIaRCanwYWuiNYgWd6uEu76NduHoJDwCl2Hk(me.mioclient.mixin.DuckReplenish2 var0) { return false;}
+    public me.mioclient.ducks.DuckReplenish2 m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(java.lang.Class var0) { return null;}
+    public boolean m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(me.mioclient.ducks.DuckReplenish2 var0) { return false;}
+    public boolean m$$U07Rr2ofjRcmUA6QhPzXslXNOFufwtMiGJG8TZchIFZaWxl3hMhO2YZrsAsNAVIaRCanwYWuiNYgWd6uEu76NduHoJDwCl2Hk(me.mioclient.ducks.DuckReplenish2 var0) { return false;}
     public static java.lang.String m$$IAmd238jRyxndbcyk9mH2CRz0PcGarzP1AXZLxgc2FMyUhuvCHppKhW6lgydXkl5u7iPxmArWw62mTvl1De7RBKU7A104Rxcg(java.lang.invoke.MethodHandles.Lookup var0, java.lang.String var1, java.lang.Class var2, int var3) { return null;}
    public boolean unregister(Object var1) { return false;}
    public boolean register(Object var1) { return false;}

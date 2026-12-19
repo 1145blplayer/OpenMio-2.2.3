@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class WelcomerHelper implements me.mioclient.mixin.DuckBorders {
+public class WelcomerHelper implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.module.exploit.NoMineAnimation m$$ZEQtDU9MrmYUgNdNOEvAOhyc61vXH4UglMAqtokX4Y9Dn4DJ8NWgfpzZzniylbxesewNaXGz1NgARAREVnFXknQFZ2LVptqtV = null;
     public static final me.mioclient.module.exploit.FastLatency m$$SGKlYnCBqP9au0CWh28PbXBcMs5aW8OP8lyb3lDw2XOTo9Gnfdo847v6Z51YeRx7mzoYGEBiEtcZ4CFonmCL4sWzfLJumvLAF = null;

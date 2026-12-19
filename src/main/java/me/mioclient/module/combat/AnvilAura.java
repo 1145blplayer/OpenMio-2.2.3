@@ -44,7 +44,7 @@ public class AnvilAura extends me.mioclient.module.Module {
     public static java.lang.reflect.Field w(long var0) { return null;}
     public static int u(long var0) { return 0;}
     public boolean m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(me.mioclient.HitmarkerHelper7 var0) { return false;}
-    public me.mioclient.mixin.DuckObject17 m$$BwEiPcdKHeam8Th0opyulrerFft2CdWz9fdwcP2Qplk3IYuKZt2JqwHabX9voGHQZ7psnWWdR9JO4Jg1hAXQx3x8cDnLYPk4u(int var0) { return null;}
+    public me.mioclient.ducks.DuckObject17 m$$BwEiPcdKHeam8Th0opyulrerFft2CdWz9fdwcP2Qplk3IYuKZt2JqwHabX9voGHQZ7psnWWdR9JO4Jg1hAXQx3x8cDnLYPk4u(int var0) { return null;}
     public void m$$U07Rr2ofjRcmUA6QhPzXslXNOFufwtMiGJG8TZchIFZaWxl3hMhO2YZrsAsNAVIaRCanwYWuiNYgWd6uEu76NduHoJDwCl2Hk(me.mioclient.event.AutoToolEvent var0) {}
     public boolean m$$GiZfUtIzdPDN6Di8UtAQL2kJb46W00Xe6BeaWCsnwMnIG0pmipHfQi309garOgdEDKOWYO3rZLoUlDDwveQPLfLRxPXEWmrxm(net.minecraft.util.math.BlockPos var0, int var1) { return false;}
     public static java.lang.String m$$h8X8FqejCoJlHJfCHCRQvALtiqgdwAcrCFO7mGANDFVyatczYPPZbKXWXlKxLwcCq19OuRVITE7uuKhT1NvMSP6PqDI74gMea(java.lang.invoke.MethodHandles.Lookup var0, java.lang.String var1, java.lang.Class var2, int var3) { return null;}

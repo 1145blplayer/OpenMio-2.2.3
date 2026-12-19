@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class UtilHelper4 implements me.mioclient.mixin.DuckArmor {
+public class UtilHelper4 implements me.mioclient.ducks.DuckArmor {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public me.mioclient.AutoToolHelper8 m$$Dfm5XeZQmFNOedWuceFO3Ijx1GZeHuqtWF3LkFLMjl8lQmc78VLORpXQwbT5YkV51g6usVQMxTnHPYeYzZwsvEc8CoD8YCPWi;
     public me.mioclient.AutoToolHelper8 m$$connwPkjFPDyNIXiicJPgkJoI3WVxnFZxIR72cRi97PpB7WF7TaQELpwjmbe3gTKAMBMS0WDFOZQCzgyOku0P9BQBTbhW0Ngr;

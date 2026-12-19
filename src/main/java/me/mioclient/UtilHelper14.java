@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class UtilHelper14 implements me.mioclient.mixin.DuckBorders {
+public class UtilHelper14 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static me.mioclient.module.render.Markers m$$BLy8EMrCkN9RqkYqVUoQAEXKlh4H8AI6hbusZhlaRkHXiHWgVgA8NVdfF1V5CSNwP10r4qCtGWzvMQOKH8XnSwcVkViserPNE;
     public static final net.minecraft.util.hit.HitResult m$$ZQPKVz0pT1Agp2VSQ7CHTV34L4nR1x1wfbquyUIH3WlaKRNlMj8Layu01rQXH52aU82PYi8lsPskfsgEPrmEer1PFTAcXkTw8 = null;

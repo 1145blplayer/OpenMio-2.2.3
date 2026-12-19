@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class UtilHelper111 implements me.mioclient.mixin.DuckObject10 {
+public class UtilHelper111 implements me.mioclient.ducks.DuckObject10 {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public me.mioclient.module.combat.BedAura m$$kGbMmKnKTveLjgrvmxQV4MiaIgcG8ZA8S4GcEYs7ZvCZ45bgCCkyBjtFDstUvn8WwjffHos9YCa9FWcmeoMVAl1BiTCGehsv1;
     public net.minecraft.util.math.Vec3d m$$UMdQwwCD4w2OInGzYUSBwmD96ZsDSr5bB2doptx19QGJGWskRokTsDZjvFuSyQO1w90NooxqlMMJv0hdDM2DBnX0obYm6OV7p;

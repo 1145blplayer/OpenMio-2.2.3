@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class NameProtectHelper implements me.mioclient.mixin.DuckBorders {
+public class NameProtectHelper implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public java.util.Map m$$7wvVsFzcifcu8AIGR00Pbh665VwzgckpdiGsRaJAtMFaO1QavV4xlIDcOag6fiRjBXqTMHazqYyFkgqwl8omFK9nO14M6KKq5;
     public java.util.Map m$$iAfUttHUpxBaVi8qiRDG0m3IrNhuirMHL7dFOxVoHrc69aGIqUYZDikl1pdywtYD1jbNqTF4nlbJ3dAod985MLP17YEfUcULK;

@@ -21,6 +21,6 @@ public enum Enum_mtYPCq {
     public static int a(long var0) { return 0;}
     public static void a() {}
     public static java.lang.reflect.Field a(java.lang.Class var0, java.lang.String var1, java.lang.Class var2) { return null;}
-    public me.mioclient.mixin.DuckObject8 m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(me.mioclient.module.combat.HoleFill var0) { return null;}
+    public me.mioclient.ducks.DuckObject8 m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(me.mioclient.module.combat.HoleFill var0) { return null;}
     public static java.lang.String m$$b81k17CPC53ALjLoB9oRR3Ph9D0dSToqUiCI6EQyhskbJJGWon1n88GnjKK7TsULb78NA2lUCdHwQgi8VQCRMhtOXWSzHOutW(java.lang.invoke.MethodHandles.Lookup var0, java.lang.String var1, java.lang.Class var2, int var3) { return null;}
 }

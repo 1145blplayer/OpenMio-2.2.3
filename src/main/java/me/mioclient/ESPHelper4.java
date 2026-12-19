@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class ESPHelper4 implements me.mioclient.mixin.DuckBorders {
+public class ESPHelper4 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static me.mioclient.ESPConsumer m$$TZr6MSCrKevIO6kdYemef1C6Rhi0n0NUtzKscx45r6to9CRSrdeG0ZGiLv1JwAu6UHjLCZd9n123ji0kB1BmNWHKCa95H1J4J;
     public it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap m$$ht2BYMEMwQH28aKhTLu8NcYgWXv8WPlpBF8CIDaByYOveb9pbguvVHdK80azDJeQMygwZDJrVtJMlwdSg407gUivV6RMXm3FQ;

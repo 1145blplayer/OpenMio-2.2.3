@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class PrefixHelper5 implements me.mioclient.mixin.DuckBorders {
+public class PrefixHelper5 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public double m$$2ZPCnwQXfnx1MxiuUcO0rMpTU3o25KcSoagG8rGkXenR8pJNqZZrMvQfMUUM26cY0nuk8Q1rdWChwiecr5xoS2Ao7E9CApQ3F;
     public double m$$t3zMqM5GOLIK0Oqi0ZzKN5M4ASmiAn4GEXzlojtUDk3l37DzxUEGyj7yqAaPjAhJI7ET7dFxUG6YLcI8gpOdmuGtGwajAtKDu;

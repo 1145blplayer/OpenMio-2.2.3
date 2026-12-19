@@ -1,6 +1,7 @@
 package me.mioclient.mixin;
+import me.mioclient.ducks.*;
 
-import me.mioclient.mixin.DuckZoom;
+import me.mioclient.ducks.DuckZoom;
 import net.minecraft.entity.EntityType;
 import net.minecraft.entity.decoration.EndCrystalEntity;
 import net.minecraft.world.World;

@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class StashFinderHelper2 implements me.mioclient.mixin.DuckReplenish2 {
+public class StashFinderHelper2 implements me.mioclient.ducks.DuckReplenish2 {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public java.lang.String m$$H26H8LZeUWwMXk76CwS6tA9f7RT4yBq9HOA3MXubUvzHdO2TiTniCfMGFbdzGTNVpqd5KXjm7sWkP6ssCS7d47ps4USwNvYMM;
     public int m$$VLKK2ZOEoxUdtYORZtAA1Xt3Tr2rgPVBFu1izsjMRScae0kqPJwrcjEvOfHeDVVXFVfYSVpNy8Ou8bPzKrYvvExQV3kxyj2uJ;
@@ -32,5 +32,5 @@ public class StashFinderHelper2 implements me.mioclient.mixin.DuckReplenish2 {
     public double m$$Q2ERdZ3xRYod7FvlIkKynPG6KHLWrQoM5iordEXbaZEYXfQkcOqvxAKQyLvVZJCMKlr1nUMmH78xV93T7xzST9gkbYpDYQGwm(int var0) { return 0.0;}
     public java.lang.String m$$kergExhnNSd3krNItbrWSQPjjSp4SBFVuUGQukSjnU4wP52pGeW8bvhDozGe08i7qxrA72vnRX7cmzM5IBdkcpU1gBIHo6S80(int var0) { return null;}
    public net.minecraft.text.Text m$$IY50PTNA4tWJl1HXAkpsWybaNO83dt7OhCDWsz4WSbcCQ6lpZyOf1yjxaMIjbNW3F4wL5yGVdJtpvysZ7t2RT90VuLljL08CF() { return null;}
-   public me.mioclient.mixin.DuckReplenish2 m$$usnzfPeWGy6iAn1uPJLR6UgsJVhf38ORt1lPLe11bmnTdwQdPcmX3d47CHJiqfOhVCdu73R8QDlxYkQQkQDkuxD5AsqWq6mRg(java.lang.String var0) { return null;}
+   public me.mioclient.ducks.DuckReplenish2 m$$usnzfPeWGy6iAn1uPJLR6UgsJVhf38ORt1lPLe11bmnTdwQdPcmX3d47CHJiqfOhVCdu73R8QDlxYkQQkQDkuxD5AsqWq6mRg(java.lang.String var0) { return null;}
 }

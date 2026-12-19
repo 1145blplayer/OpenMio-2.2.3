@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class UIHelper6 extends net.minecraft.client.gui.screen.Screen implements me.mioclient.mixin.DuckBorders {
+public class UIHelper6 extends net.minecraft.client.gui.screen.Screen implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final net.minecraft.util.Identifier m$$rPi6vTDsekhZvpKkc3yro4qRxtjXpnnfwnnq2TokZToGD3CuAcM2d8B689ZsGemRxpFmljrLKyylGa1wJYrRfYGfPOVffJP7B = null;
     public static final me.mioclient.module.misc.ChestSearchBar m$$KcK4pkIohsN0WpOL214ndnyuAq7Je3r56jVQ0FMRTUKtQUljEZLmhHHPSFQV0McVg3ZqsqFkwTJtSqZ6ap8zMUTr9kxDxoiK9 = null;

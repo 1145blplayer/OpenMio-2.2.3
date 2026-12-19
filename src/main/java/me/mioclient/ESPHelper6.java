@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class ESPHelper6 implements me.mioclient.mixin.DuckBorders {
+public class ESPHelper6 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.module.render.Xray m$$Lhnt4eMm7PBDqWWrRuutXGqtosx2hFBfYFi3mKwkq9gu0jhSg1rjAVS6JqZLiDqxfFrrWb00mE0eZ9KGssckvtOMeEfanUcGi = null;
     public me.mioclient.CryptoHelper m$$zal4TWfUehLbp0llYl5HtAAC6sNZ1Ourp1rYb1S4ACV5wxkwtf7HGbhJWQaoI4NE2f9PWr8ev5QJaoEjNXfqrducxWVM2OC3m;

@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class HoleSnapHelper implements me.mioclient.mixin.DuckBorders {
+public class HoleSnapHelper implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public me.mioclient.NotificationsHelper2 m$$rn4ryrZulkfNtHYnctMe2rGJRndKBXvU7a5J3kz6wveAF0DczUbAKgVnlEqTD8ZxV1JbUlJwTC0yv3PZkRmhAHBDXORgepY5E;
     public net.minecraft.item.ItemStack m$$OU6N3r0Uce5VKXKBnokFxdjLijQKehSPISdCziYm2WdosYywCuVKzw1Gs8ZMiSqm9Ur3aksiqol2bdxsfvei9mC10Ob6UMdus;

@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class UtilHelper27 implements me.mioclient.mixin.DuckObject8 {
+public class UtilHelper27 implements me.mioclient.ducks.DuckObject8 {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.module.render.Xray m$$bb1BzAUIv1CLSpdqdlTONEnTjhq7AdwRQU592rKqthRscTvUKQlfogyQzNvIwmJQDfK9jyiQjxbLT0QqaQ4v0B8GkrKNK6TC0 = null;
     public me.mioclient.module.combat.HoleFill m$$USjgxaobb301IS5WyYkR8oNqvGIKOHlboxoxzUP8BnCDbedSMC1N7qmykaJDsYIyUuh1udan7BuP15DFwFDgYQxELx8fFWG6o;

@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public abstract class HoleSnapHelper3 implements me.mioclient.mixin.DuckObject, me.mioclient.mixin.DuckBorders {
+public abstract class HoleSnapHelper3 implements me.mioclient.ducks.DuckObject, me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static me.mioclient.module.render.Xray speedmine;
     public me.mioclient.module.exploit.HitboxDesync m$$zpU4VJOk6CiQeXjMV0I4ajgx9pE8H3nZamsNfkXR3N8RFWtMVEovkqeadOYiQbPreqlOgeDnPkHAcCYI7TghDJPErzGeB8XGt;

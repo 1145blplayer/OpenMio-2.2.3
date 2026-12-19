@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class HitmarkerHelper3 implements me.mioclient.mixin.DuckBorders {
+public class HitmarkerHelper3 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final org.apache.logging.log4j.Logger m$$jpxWNhj5BbytDH7e6t3l7fSXGvEb1oaYWUacR30MzSbNi0ncWNe24lArHg7oRur1ykQkPi3wRUbPAGGFNEdZqQKgHpLMwQb8m = null;
     public static final java.lang.String m$$ZkiUAEUQwoGWSfLpQIs0pr7PjotS8Z0b2tSkOEAzcwCLuNfin2fBAAD1y3zQUJOYtPz3DQwg6VLtxsYvHGe1bO3q0Tov45FVc = null;

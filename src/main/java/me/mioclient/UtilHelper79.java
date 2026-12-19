@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class UtilHelper79 implements me.mioclient.mixin.DuckReplenish2 {
+public class UtilHelper79 implements me.mioclient.ducks.DuckReplenish2 {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public java.util.Map m$$3lcfB2clQgeeCScZDgvzCmx9J7voN0hZ8TkCgow6uArgqhcD3OFVPhN63MTOQQYgKtN7gbMGIQSbEIvXPQV1xrfQjxUM9zO60;
     public java.lang.String m$$OCzsfjhGmfo2jymnmfbwHz9KopHBrOsa3bqPvdtSIGgYqRHZZ6Oa9pxe6qDIpUoe39bQTuek1U2Nkie1tr35oQ9K9gR9RMVfF;
@@ -23,5 +23,5 @@ public class UtilHelper79 implements me.mioclient.mixin.DuckReplenish2 {
     public static java.lang.Object a(java.lang.invoke.MethodHandles.Lookup var0, java.lang.invoke.MutableCallSite var1, java.lang.String var2, java.lang.invoke.MethodType var3, java.lang.Object[] var4) { return null;}
     public static java.lang.invoke.CallSite a(java.lang.invoke.MethodHandles.Lookup var0, java.lang.String var1, java.lang.invoke.MethodType var2) { return null;}
    public net.minecraft.text.Text m$$IY50PTNA4tWJl1HXAkpsWybaNO83dt7OhCDWsz4WSbcCQ6lpZyOf1yjxaMIjbNW3F4wL5yGVdJtpvysZ7t2RT90VuLljL08CF() { return null;}
-   public me.mioclient.mixin.DuckReplenish2 m$$usnzfPeWGy6iAn1uPJLR6UgsJVhf38ORt1lPLe11bmnTdwQdPcmX3d47CHJiqfOhVCdu73R8QDlxYkQQkQDkuxD5AsqWq6mRg(java.lang.String var0) { return null;}
+   public me.mioclient.ducks.DuckReplenish2 m$$usnzfPeWGy6iAn1uPJLR6UgsJVhf38ORt1lPLe11bmnTdwQdPcmX3d47CHJiqfOhVCdu73R8QDlxYkQQkQDkuxD5AsqWq6mRg(java.lang.String var0) { return null;}
 }

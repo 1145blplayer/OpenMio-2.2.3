@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class MetricsHelper2 implements me.mioclient.mixin.DuckBorders {
+public class MetricsHelper2 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public me.mioclient.module.movement.Speed2 m$$hgbcqovAUua0hCCFWFvObo8EbOjO4pXgceZ5S1Ad25YruttfC5QYimZBt6yLcA5QfKIibwJHxQdOcVD4zSJ2zOibqSvTCs7nA;
     public me.mioclient.NotificationsHelper2 progress;

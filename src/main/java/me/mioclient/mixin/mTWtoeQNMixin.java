@@ -8,17 +8,17 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({HandledScreen.class})
 public interface mTWtoeQNMixin {
    @Accessor("y")
-   default int getY() { return 0;}
+   int getY();
 
    @Accessor("x")
-   default int getX() { return 0;}
+   int getX();
 
    @Accessor("focusedSlot")
-   default Slot mio$getFocusedSlot() { return null;}
+   Slot mio$getFocusedSlot();
 
    @Accessor("backgroundHeight")
-   default int getBgHeight() { return 0;}
+   int getBgHeight();
 
    @Accessor("backgroundWidth")
-   default int getBgWidth() { return 0;}
+   int getBgWidth();
 }

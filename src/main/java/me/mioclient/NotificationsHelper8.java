@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class NotificationsHelper8 implements me.mioclient.mixin.DuckArmor, me.mioclient.mixin.DuckBorders {
+public class NotificationsHelper8 implements me.mioclient.ducks.DuckArmor, me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public java.util.Map m$$MQ07SPB4WHHod0p9H6ZeAcRvlcVQB9t8W5nODgWyl3bdM07lM8ORYbKsSx7yuzQbnRUd8MGugNki8U26dZzsAvcnsWNZFMzlr;
     public java.util.Map m$$yD7tQUl5BUd4tpXnxjWnj9Ta5OY8qkNBwVipGzMvFxG0remUMOyOnvYvzceFw5VWKByu0Ez9o0mkcmDS7b1KubjfoMlQtPJPa;

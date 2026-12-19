@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class AutoBowReleaseHelper2 extends me.mioclient.UIHelper6 implements me.mioclient.mixin.DuckBorders {
+public class AutoBowReleaseHelper2 extends me.mioclient.UIHelper6 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public me.mioclient.UtilHelper190 m$$bS85WMzKz3Hm7dH9Bq8qNVcnAirUIjsLuX4vChX3UuPpYjDEkSyFMl6HrCkSeqv4gU4lbHc1LnjprTGqqsh3lob5Dzc3qOKru;
     public static final int[] m$$vBhlL5JkeR2SjRSHiturqThAU1ZpIcnytt9AnVkpP0ijeqGFryVs54N6bWEnATVzBwpUKmvlR8RrTOkdVzLfN0yNovK5xJoZf = null;

@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class FastFallHelper2 implements me.mioclient.mixin.DuckBorders, me.mioclient.mixin.DuckUI {
+public class FastFallHelper2 implements me.mioclient.ducks.DuckBorders, me.mioclient.ducks.DuckUI {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.NotificationsHelper19 m$$SLxXDctxjrCoj3ZkUjYLg841aai6wQMso5PVir63uChMFilQyEPITYPRS84Yo5VwzqmRiq2MoIPsIs59ClvB2vxQvkxHNWDKQ = null;
     public java.util.List m$$foAS5tzmzbVQ145djGhDogpBZjZ6Sur0OhLfPI7xZuP35xaHV644QzhlP3bmUaFtqLMAZa3N1OLG4ackcEq7Yn2knaBwQG1TY;

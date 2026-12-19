@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class UIHelper9 extends me.mioclient.UtilHelper210 implements me.mioclient.mixin.DuckObject14 {
+public class UIHelper9 extends me.mioclient.UtilHelper210 implements me.mioclient.ducks.DuckObject14 {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public java.util.ArrayList m$$9gcuE829It93UgYjJX934Hf8S91tsvkc09P5L5Cnhop2g8tPNnB7EbMRA06fdTCnVa8k87TKpxq8a18z92Bj6ATVcAjWpjQm6;
     public me.mioclient.NotificationsHelper13 m$$la1MMquaIU06UC4OBzAUERCyw7CfQjwJ2GlrAnEmBG1ybyUN5yrjaMkABENIsxIjYKezJwR0DnXYAHSy2xXaWGEBe6ZMeQpx2;

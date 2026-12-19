@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class NukerHelper5 implements me.mioclient.mixin.DuckObject9 {
+public class NukerHelper5 implements me.mioclient.ducks.DuckObject9 {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public java.lang.String[] m$$BXbMpoONbhHBj7bZctG0JnieN6K9Qw3aEDA0ZtrjYz3LoYNt4XpLCamCWxDQiizoONiULCuulXGdQZd7AKoxABXdlQpxbFdhF;
     public boolean m$$qPHGOo3wMyWQeREOHiDuEDzS586KuvKmsC9DAfNcv3vSjh9EcEnczg66Mkk73WjFhnxTQHoiyRLonDDkij7EwIoJy7oUWMLPR;
@@ -34,5 +34,5 @@ public class NukerHelper5 implements me.mioclient.mixin.DuckObject9 {
     public static java.lang.String m$$opM3OM1dx6tq6vVWdOlCgvFuMbcYERp9tBisG0kTymIC8q9CEYhbCNssnR16BzQMej5W05vkqW5ibrpEElZHqnguUXumBeU01(java.lang.invoke.MethodHandles.Lookup var0, java.lang.String var1, java.lang.Class var2, int var3) { return null;}
    public Object m$$cHoCIJVyvve7jcDPES24ZHNm1Cu9gAMfHI6fHqyrnzgAxyh0Z1tDFI5M5AS4oa0JXzZUyDiwkf86Lzq7mfz6Ky0GC9eaNVsFO() { return null;}
    public java.io.DataInputStream m$$VNUxFdmTkySgC55SUm8AuE43GkoYdtoEdVCYZ8rZWUZMa5Mi3mcSOtw0aV4xhExsIlyZfemYIoxfdc4tghJwIOe7MEV6NfTGW(byte[] var0) { return null;}
-   public me.mioclient.mixin.DuckObject9 m$$U07Rr2ofjRcmUA6QhPzXslXNOFufwtMiGJG8TZchIFZaWxl3hMhO2YZrsAsNAVIaRCanwYWuiNYgWd6uEu76NduHoJDwCl2Hk(byte[] var0) { return null;}
+   public me.mioclient.ducks.DuckObject9 m$$U07Rr2ofjRcmUA6QhPzXslXNOFufwtMiGJG8TZchIFZaWxl3hMhO2YZrsAsNAVIaRCanwYWuiNYgWd6uEu76NduHoJDwCl2Hk(byte[] var0) { return null;}
 }

@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class TotemsHelper2 implements me.mioclient.mixin.DuckBorders {
+public class TotemsHelper2 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final long m$$zFhhnObu2jBryzKlwiuSWysttq0zPt6gCLywupsEFnAdaTuV9v8mwbYkHaPjtZqADPn6UVl28SyNPHKyO8m4cgY8lM2p6gH4J = 0L;
     public me.mioclient.module.render.Xray m$$rpW4KIetaU99eHlv6jzDV9OHQCI7ucQ6XR31VpTG6aEGXb6QEfhxT5rNPct9CcgGadF6j0TtU4441AIC4dd2TgDiddge9NDxW;

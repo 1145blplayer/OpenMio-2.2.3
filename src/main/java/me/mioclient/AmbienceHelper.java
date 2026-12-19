@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class AmbienceHelper extends me.mioclient.NotificationsHelper3 implements me.mioclient.mixin.DuckBorders {
+public class AmbienceHelper extends me.mioclient.NotificationsHelper3 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public me.mioclient.SpeedHelper9 m$$FurwO93LANcPomtYu2jtCpbpRYbIIAXIuOtIRRxlZhhfSUSFe8fsUQ9JmFvljVDHjIp1jbDmyLbaah4Y6yT7f2i2arpos2dq0;
     public me.mioclient.UtilHelper215 m$$lmVViDCIBP8h8gMxQEmlGRBkxmUXxzXbQ9kJQRRCRNm3Vwi6Iiu4xjpBMMlPTyMSKWbFZiDJd19IW7IkMQTGz1S3TfwPLEzmb;

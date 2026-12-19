@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class TradeHelper4 implements me.mioclient.mixin.DuckBorders {
+public class TradeHelper4 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public java.util.ArrayDeque m$$6U8dJEFvQYFevuQ2YJMjesbIY17GTDlUuUMtjIK8mY8JB29nelscfUA7BI2VJd0lJhOZXs00fJg5FWLD5wMYo1hbKtwLhOEGS;
     public double m$$emWGWtBX2ma5j6wBKUPNAwLjpb8yRNSYLrc0CtNRHWbQb70g0FtExD228Jz5RbkHFEJipZRL3EI4B3tMQHHlkRQq3JhvrXtN8;

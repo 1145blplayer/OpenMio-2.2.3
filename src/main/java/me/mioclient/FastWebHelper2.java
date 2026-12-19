@@ -10,7 +10,7 @@ public class FastWebHelper2 extends io.netty.handler.codec.MessageToByteEncoder 
     public static final java.lang.Object[] c = null;
     public static final java.lang.String[] d = null;
     public FastWebHelper2() { }
-    public void m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(io.netty.channel.ChannelHandlerContext var0, me.mioclient.mixin.DuckObject9 var1, io.netty.buffer.ByteBuf var2) {}
+    public void m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(io.netty.channel.ChannelHandlerContext var0, me.mioclient.ducks.DuckObject9 var1, io.netty.buffer.ByteBuf var2) {}
     public static int a(int var0, long var1) { return 0;}
     public static int a(long var0) { return 0;}
     public static void a() {}

@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class HoleESPHelper5 implements me.mioclient.mixin.DuckBorders {
+public class HoleESPHelper5 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.GraphConsumer m$$6mO8kXVXkUPXbA8q17xu4RscWY4QvXSlt7pSjF6cXlchsnn22GaQXQt5F4Oy9J7ZAHf8zCuh8p7v0IEDTfyQ18GgL2MVg26EP = null;
     public static final me.mioclient.GraphConsumer m$$qhfCqjzFIQILsfncqBUVE9H3iH2d53pzDvoIVgVUZ4nkJH6erOsOfu1fRawJOp51HU3FDgr44LRcaA9BDI4ctgQcPwZbLPgTB = null;

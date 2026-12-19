@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class LogoutSpotsHelper3 implements me.mioclient.mixin.DuckBorders {
+public class LogoutSpotsHelper3 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.GraphConsumer m$$xEte45wk0NIx0JPzdqpWIzMz2VtkITqCOJ7246Cle0S0BrOBmjQZzC6MFtHg7GvEpErQES6dUOvzeqo0hzaYmRuiwCbdBRFFJ = null;
     public static final me.mioclient.GraphConsumer m$$E5JKhJ8EhDZt1xQeUgqjC3TL2kGTmA2ppjYqCYSZ58MtGWCwBvKaXbQVD0yujwmkHlfFnH0JnfRAubRLoJRYfaQsLVNpbBorD = null;

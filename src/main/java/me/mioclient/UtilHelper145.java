@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class UtilHelper145 implements me.mioclient.mixin.DuckBorders {
+public class UtilHelper145 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static boolean m$$vxB9DRPtpvmCIUR78v5rubBwwV52nbx0ZW5tlK92jVYk8Sy5q3M1hTrNVzrKRLMyZ9IWvQrQuZ1vEC3jVG6KEOEB5v0sfQKv5;
     public static java.util.List m$$lnvRfV73gdnidKIf2qg3VJPcKn3jqXx8kYq36eDK6OZV7gNcWuAzD4I69Gi4gQ6KgTjMThQqpH30KDW2FF1P5tM5CKMKVhmHL;

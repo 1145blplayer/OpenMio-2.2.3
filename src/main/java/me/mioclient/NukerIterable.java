@@ -20,5 +20,5 @@ public class NukerIterable implements java.lang.Iterable {
     public static java.lang.reflect.Field a(java.lang.Class var0, java.lang.String var1, java.lang.Class var2) { return null;}
     public static int a(long var0) { return 0;}
     public static java.lang.reflect.Method a(java.lang.Class var0, java.lang.String var1, java.lang.Class var2, int var3, java.lang.Class[] var4) { return null;}
-    public void m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(me.mioclient.mixin.DuckArmor var0) {}
+    public void m$$zuygEX3RyGt3VlqW38nhmw8TCwaq1BeiOyLA3j6XAbvXIoeC3N2X8wU8ldfYs0j6jwg2Tjra3LXe7wUZLEEazqs6nC0X8W9F8(me.mioclient.ducks.DuckArmor var0) {}
 }

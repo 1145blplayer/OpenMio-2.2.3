@@ -6,7 +6,7 @@ import net.minecraft.entity.Entity;
 import me.mioclient.BordersHelper4;
 import me.mioclient.CryptoHelper2;
 import me.mioclient.XCarryHelper2;
-import me.mioclient.mixin.DuckSelfWeb;
+import me.mioclient.ducks.DuckSelfWeb;
 
 public class Event11
    extends Event {

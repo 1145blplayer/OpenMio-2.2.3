@@ -1,7 +1,7 @@
 package me.mioclient;
 import com.mojang.brigadier.StringReader;
 
-public class NotificationsHelper4 implements com.mojang.brigadier.arguments.ArgumentType, me.mioclient.mixin.DuckBorders {
+public class NotificationsHelper4 implements com.mojang.brigadier.arguments.ArgumentType, me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public java.lang.String m$$uTc6akMeau0KNG1T6LFzAYxf5GRLHFrJVcCCq52Tc9p6G5tbwCUZHXZjRwSPLLU1JE1y1xB88mQe8xDplBd6siGKUMVItaBgM;
     public me.mioclient.module.Module m$$iSDMWlE3AHiJ4bTdjDQE0wWelvq0JPNCnazOqsQcLLTAUtl7un91pbQV6tGhjmOPxxPdbFN2CHLoZaiVCwXCAEPY0OqGt7AQt;

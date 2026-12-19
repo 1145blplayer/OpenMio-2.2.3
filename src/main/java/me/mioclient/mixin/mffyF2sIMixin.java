@@ -1,4 +1,5 @@
 package me.mioclient.mixin;
+import me.mioclient.ducks.*;
 
 import net.minecraft.client.WindowEventHandler;
 import net.minecraft.client.WindowSettings;

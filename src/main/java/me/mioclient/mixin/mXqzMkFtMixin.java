@@ -10,11 +10,11 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin({ChatInputSuggestor.class})
 public interface mXqzMkFtMixin {
    @Accessor("window")
-   default SuggestionWindow getWindow() { return null;}
+   SuggestionWindow getWindow();
 
    @Accessor("parse")
-   default ParseResults getParse() { return null;}
+   ParseResults getParse();
 
    @Accessor("pendingSuggestions")
-   default CompletableFuture getSuggestion() { return null;}
+   CompletableFuture getSuggestion();
 }

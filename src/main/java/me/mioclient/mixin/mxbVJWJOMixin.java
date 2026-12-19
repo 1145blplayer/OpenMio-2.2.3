@@ -1,6 +1,7 @@
 package me.mioclient.mixin;
+import me.mioclient.ducks.*;
 
-import me.mioclient.mixin.DuckZoom2;
+import me.mioclient.ducks.DuckZoom2;
 import net.minecraft.client.option.SimpleOption;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;

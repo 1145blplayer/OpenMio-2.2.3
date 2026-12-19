@@ -25,7 +25,7 @@ public class ModuleListHelper4 implements com.mojang.brigadier.arguments.Argumen
     public static int a(long var0) { return 0;}
     public static void a() {}
     public static int a(int var0, long var1) { return 0;}
-    public me.mioclient.mixin.DuckReplenish2 parse(com.mojang.brigadier.StringReader var0, int var1) { return null;}
+    public me.mioclient.ducks.DuckReplenish2 parse(com.mojang.brigadier.StringReader var0, int var1) { return null;}
     public static me.mioclient.ModuleListHelper4 simple(me.mioclient.NotificationsHelper7 var0, int var1) { return null;}
     public static java.lang.String m$$4NaA4s46sNqOlWm7xk5ZNpGvDB6jbNVOFnLYH9BpkZiWPwomzUtmqhZ2Pc150SzDiRqs0AMHTzst4UAmnweYddgF0Fy3IRM0S(java.lang.invoke.MethodHandles.Lookup var0, java.lang.String var1, java.lang.Class var2, int var3) { return null;}
     public java.util.concurrent.CompletableFuture listSuggestions(com.mojang.brigadier.context.CommandContext var0, com.mojang.brigadier.suggestion.SuggestionsBuilder var1) { return null;}

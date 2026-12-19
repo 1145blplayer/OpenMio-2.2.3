@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class ParticlesHelper extends me.mioclient.NotificationsHelper7 implements me.mioclient.mixin.DuckArmor, me.mioclient.mixin.DuckBorders {
+public class ParticlesHelper extends me.mioclient.NotificationsHelper7 implements me.mioclient.ducks.DuckArmor, me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.module.ZOIbeKxWmqkLhnLDt14t m$$ZeEUXHK66sCSvCQMVk2oHAkYZqLdByGCipi2GY5SBb4SYtqq8nK4e0k2eLAMgas9055SZunXPK4WwySQNoqEBlK8na4IAbpv2 = null;
     public static final net.minecraft.command.CommandSource m$$L6oCxohTw3BvQ5RgtUJE4xR3AMMyNFK4rUsWUp8GROKI7f5fWToF1rrT0JkcwuZ867kZLUt8KUgh0w33g8oOS17bLchYziWTG = null;

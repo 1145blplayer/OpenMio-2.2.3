@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class AutoToolHelper7 implements me.mioclient.mixin.DuckBorders {
+public class AutoToolHelper7 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final me.mioclient.GraphConsumer m$$YkyyJIBLlDS6eDphfBDFBaffPthycUjQSAlfDrKB9xraKoZgQP9iFQ7gv9H4RzK8tCKzz8zACnSRKfYa98xO3HgpIfGYIMOlS = null;
     public static net.minecraft.client.util.math.MatrixStack m$$adM2mmKxuICWH4dFdP7fsiYAg05Dbrxu4yrDlp1ropnHVPJHX1GhQflHlJqDWcEmyiWU17woLGg3mQ7WiSZWDQgf4igVRfFSS;

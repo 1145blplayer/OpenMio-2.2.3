@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class KeyPearlHelper3 implements me.mioclient.mixin.DuckBorders {
+public class KeyPearlHelper3 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public static final float m$$xQhInQr7unM5DvCMmuPmDYlV59KeN2i3zI6UTwEHrPvguP2HNlDUFl5Z0EHp9hYBinKhWhMcthEgNawUMhguoryJDSiEvZUWf = 0.0f;
     public static final float m$$EKSi9psJlTKMlduA3xZo3c6lzya6ErEuJjgAx9z9dtAFFymzOQob0NX4IGOxj81pLYXhXhwa0jpySHbMXl9nXj0cpbG10xSR7 = 0.0f;

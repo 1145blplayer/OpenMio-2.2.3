@@ -1,6 +1,6 @@
 package me.mioclient;
 
-public class SpeedHelper4 implements me.mioclient.mixin.DuckBorders {
+public class SpeedHelper4 implements me.mioclient.ducks.DuckBorders {
     // [src-fix] signature stub regenerated from class file (decompile unavailable)
     public me.mioclient.SpeedHelper9 m$$Ewj3VdhmxX9qavyYzZhD6POqdMmNcEvsORnfQhn3U7ZYkPii2OiPy3pdZdGZlbaI00Iiy7ITTvKHAVceaIAwZScYzwx3MeJS9;
     public java.util.Map m$$8lHFCHB5G4twLA9vXtkpaXmTQs9IjVviLNTtgFLNrJgjbGiEDBc1t5KRsHd4L6o8YIlOsmE6yIE9ZkI0MYBZgC6qSMrZTeNYn;

@@ -1,6 +1,7 @@
 package me.mioclient.mixin;
+import me.mioclient.ducks.*;
 
-import me.mioclient.mixin.DuckPrefix;
+import me.mioclient.ducks.DuckPrefix;
 import net.minecraft.entity.EntityType;
 import net.minecraft.entity.LightningEntity;
 import net.minecraft.world.World;
