@@ -75,4 +75,4 @@ Same jar serves as the `compileOnly` dep at build time and the runtime mod at la
 
 ## License
 
-Reconstruction for research and education. Original Mio Client copyright belongs to its author.
+Reconstruction for research and education.
